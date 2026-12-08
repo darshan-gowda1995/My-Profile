@@ -10,9 +10,10 @@ An interactive dark portfolio focused on IT infrastructure, network security, MD
 https://darshan-gowda1995.github.io/My-Profile/
 
 ## Profile
-- Senior Customer Engineer — Hakimo AI India Private Limited
-- 6–8 years of IT experience
-- Previous experience: Lightfury Games
+- Senior Customer Engineer — Hakimo (Mar 2026 – present)
+- 7+ years of IT experience · Bengaluru, India
+- Previously: LightFury Games, TEKsystems (Starbucks USA), Mensa Brands, WROGN, Nightingales
+- Certifications: ITIL 4, CompTIA A+ · MCA, Computer Science
 - LinkedIn: https://www.linkedin.com/in/darshan-n1995
 
 ## Areas of focus

@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://darshan-gowda1995.github.io/My-Profile/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=5EF2C6&center=true&vCenter=true&width=640&lines=Senior+Customer+Engineer+%40+Hakimo+AI;IT+Infrastructure+%26+New+Office+Setups;FortiGate+%C2%B7+Sophos+%C2%B7+Cisco+Networking;MDM+%2B+EDR+(CrowdStrike+%C2%B7+SentinelOne);Python+%C2%B7+Grafana+%C2%B7+MySQL+Automation" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=5EF2C6&center=true&vCenter=true&width=640&lines=Senior+Customer+Engineer+%40+Hakimo;IT+Infrastructure+%26+New+Office+Setups;FortiGate+%C2%B7+Sophos+%C2%B7+Cisco+Networking;MDM+%2B+EDR+(CrowdStrike+%C2%B7+SentinelOne);Python+%C2%B7+Grafana+%C2%B7+MySQL+Automation" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,8 +24,12 @@
 
 ```yaml
 name:        Darshan N
-role:        Senior Customer Engineer @ Hakimo AI
-experience:  6+ years in IT
+role:        Senior Customer Engineer @ Hakimo (Mar 2026 – present)
+experience:  7+ years in IT
+location:    Bengaluru, India
+certified:   [ITIL 4, CompTIA A+]
+education:   MCA, Computer Science (KSOU)
+previously:  [LightFury Games, TEKsystems (Starbucks USA), Mensa Brands, WROGN, Nightingales]
 focus:
   - New-office IT infrastructure & rollouts
   - Firewalls, switching, routing & enterprise Wi-Fi
@@ -70,6 +74,17 @@ motto:       "Built for uptime."
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/New_Relic-1CE783?style=for-the-badge&logo=newrelic&logoColor=black" />
 <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
+
+### 💼 Career
+
+| When | Role | Company |
+|---|---|---|
+| Mar 2026 – now | **Senior Customer Engineer** | Hakimo — AI-powered physical security |
+| Aug 2024 – Mar 2026 | Senior System Engineer – IT | LightFury Games |
+| Jul 2023 – Jun 2024 | Senior Network Support Engineer | TEKsystems (client: Starbucks, USA) |
+| Nov 2021 – Jun 2023 | IT Lead | Mensa Brands |
+| Mar 2020 – Oct 2021 | System Engineer | Universal Sportsbiz (WROGN) |
+| Oct 2019 – Mar 2020 | Technical Support Engineer | Nightingales |
 
 ### 🚀 Selected work
 
