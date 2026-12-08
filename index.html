@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Darshan Gowda — Senior Customer Engineer focused on IT infrastructure, enterprise technology, physical security systems and automation.">
+  <meta property="og:title" content="Darshan Gowda | Senior Customer Engineer">
+  <meta property="og:description" content="IT infrastructure, enterprise technology, security operations and automation.">
+  <meta property="og:type" content="website">
+  <title>Darshan Gowda | Senior Customer Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090e1b;--panel:#10182a;--panel2:#121e33;--text:#eef3ff;--muted:#9eabc3;--line:rgba(177,198,235,.15);--cyan:#71e1d1;--blue:#8baaff;--lime:#c3f17b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 82% 0%,rgba(61,104,171,.22),transparent 38%),radial-gradient(ellipse at 0% 35%,rgba(51,174,157,.10),transparent 32%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}.mono,.eyebrow,.tag,.metric-label{font-family:"DM Mono",monospace}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:-.04em;font-size:18px}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--cyan)}
+    .hero{padding:92px 0 76px;display:grid;grid-template-columns:1.4fr .8fr;gap:55px;align-items:center}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.14em;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,76px);letter-spacing:-.065em;line-height:1.04;margin:18px 0 22px}.hero h1 em{font-style:normal;color:var(--cyan)}.lead{font-size:17px;color:#bac6dc;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 18px;border-radius:9px;border:1px solid var(--line);font-weight:700;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:9px}.btn.primary{background:var(--cyan);color:#07131a;border-color:var(--cyan)}.btn.secondary{background:rgba(255,255,255,.03)}.btn:hover{transform:translateY(-2px);transition:.2s}
+    .hero-card{background:linear-gradient(145deg,rgba(24,40,65,.94),rgba(13,22,39,.94));border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 24px 70px rgba(0,0,0,.24);position:relative;overflow:hidden}.hero-card:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(113,225,209,.18);border-radius:50%;right:-90px;top:-90px;box-shadow:0 0 0 22px rgba(113,225,209,.035),0 0 0 46px rgba(113,225,209,.025)}.status{display:inline-flex;align-items:center;gap:8px;color:var(--lime);font:11px "DM Mono";text-transform:uppercase;letter-spacing:.08em}.dot{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 12px var(--lime)}.card-title{font-size:22px;font-weight:800;margin:22px 0 4px}.card-sub{color:var(--muted);font-size:13px}.mini-line{height:1px;background:var(--line);margin:22px 0}.focus{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:7px 0}.focus span:first-child{color:var(--muted)}.focus span:last-child{text-align:right;font-weight:700}
+    section{padding:58px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.section-head h2{font-size:30px;letter-spacing:-.045em;margin:7px 0 0}.section-note{color:var(--muted);font-size:13px;max-width:390px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile,.role,.project{background:linear-gradient(145deg,rgba(18,30,51,.88),rgba(13,21,37,.88));border:1px solid var(--line);border-radius:14px;padding:21px}.tile .symbol{font-size:21px}.tile h3,.project h3{font-size:15px;margin:13px 0 7px}.tile p,.project p,.role p{color:var(--muted);font-size:13px;margin:0}.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.tag{font-size:11px;color:#c8d5eb;border:1px solid var(--line);background:rgba(255,255,255,.025);padding:7px 10px;border-radius:7px}
+    .timeline{display:grid;gap:14px}.role{display:grid;grid-template-columns:190px 1fr;gap:25px}.date{color:var(--cyan);font:11px "DM Mono";letter-spacing:.04em}.role h3{font-size:18px;margin:0 0 4px}.company{font-size:13px;color:#d7e1f4;font-weight:700;margin-bottom:10px}.role ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:13px}.role li{padding:3px 0}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.project .num{font:12px "DM Mono";color:var(--cyan)}.project h3{font-size:16px}.project p{min-height:84px}.project .stack{color:#d2e1f8;font:11px "DM Mono";margin-top:16px}
+    .callout{border:1px solid rgba(113,225,209,.26);background:linear-gradient(110deg,rgba(113,225,209,.09),rgba(139,170,255,.06));border-radius:16px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:25px}.callout h2{font-size:25px;letter-spacing:-.04em;margin:0 0 7px}.callout p{color:var(--muted);font-size:13px;margin:0}
+    footer{padding:28px 0 40px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:30px;padding:65px 0}.grid,.projects{grid-template-columns:1fr 1fr}.role{grid-template-columns:1fr;gap:9px}.section-head{display:block}.section-note{margin-top:10px}.callout{display:block}.callout .btn{margin-top:20px}}
+    @media(max-width:540px){.wrap{width:min(100% - 30px,1100px)}.navlinks{gap:12px;font-size:11px}.navlinks a:nth-child(2){display:none}.hero h1{font-size:46px}.grid,.projects{grid-template-columns:1fr}.project p{min-height:0}footer{display:block}footer span{display:block;margin:5px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">DG<span>.</span></a>
+      <div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#contact">Connect</a></div>
+    </nav>
+    <main id="top">
+      <header class="hero">
+        <div>
+          <div class="eyebrow">IT infrastructure · Enterprise technology · Automation</div>
+          <h1>Darshan<br><em>Gowda.</em></h1>
+          <p class="lead">I build dependable technology operations — connecting infrastructure, networks, security systems and automation to keep businesses running smoothly.</p>
+          <div class="actions">
+            <a class="btn primary" href="#contact">Let's connect <span>↗</span></a>
+            <a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <button class="btn secondary" id="copyIntro" type="button">Copy profile intro ⧉</button>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <div class="status"><span class="dot"></span> Currently building at Hakimo AI</div>
+          <div class="card-title">Senior Customer Engineer</div>
+          <div class="card-sub">Hakimo AI India Private Limited</div>
+          <div class="mini-line"></div>
+          <div class="focus"><span>Experience</span><span>6–8 years in IT</span></div>
+          <div class="focus"><span>Core focus</span><span>Infrastructure & Security</span></div>
+          <div class="focus"><span>Approach</span><span>Practical · Reliable · Scalable</span></div>
+          <div class="mini-line"></div>
+          <div class="eyebrow">What I bring</div>
+          <p class="card-sub" style="margin-top:9px">Hands-on troubleshooting, customer ownership, systems thinking and automation that reduces repetitive work.</p>
+        </aside>
+      </header>
+
+      <section id="about">
+        <div class="section-head"><div><div class="eyebrow">01 / About</div><h2>Technology that works<br>when it matters.</h2></div><p class="section-note">A hands-on IT professional working across infrastructure, customer engineering and security operations — from endpoint to cloud-connected systems.</p></div>
+        <div class="grid">
+          <article class="tile"><div class="symbol">⌘</div><h3>Infrastructure & IT Operations</h3><p>Enterprise IT support, device lifecycle, office infrastructure, endpoint management and vendor coordination.</p></article>
+          <article class="tile"><div class="symbol">◉</div><h3>Network & Security Systems</h3><p>Network troubleshooting, remote access, Linux appliances, NVRs, IP cameras and surveillance operations.</p></article>
+          <article class="tile"><div class="symbol">⌁</div><h3>Automation & Monitoring</h3><p>Python-based workflows, Grafana reporting, SQL data analysis and Google Sheets automation.</p></article>
+        </div>
+        <div class="skills">
+          <span class="tag">IT Infrastructure</span><span class="tag">Network Troubleshooting</span><span class="tag">Linux</span><span class="tag">macOS</span><span class="tag">Windows</span><span class="tag">Python</span><span class="tag">Grafana</span><span class="tag">MySQL</span><span class="tag">Google Sheets</span><span class="tag">NVR / IP Cameras</span><span class="tag">RTSP</span><span class="tag">Tailscale</span><span class="tag">FRP</span><span class="tag">MDM / EDR</span><span class="tag">Vendor Management</span><span class="tag">Incident Response</span>
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="section-head"><div><div class="eyebrow">02 / Experience</div><h2>Where I've made an impact.</h2></div><p class="section-note">Customer-facing engineering, technology operations and practical problem-solving across business-critical environments.</p></div>
+        <div class="timeline">
+          <article class="role">
+            <div class="date">MAR 2026 — PRESENT</div>
+            <div><h3>Senior Customer Engineer</h3><div class="company">Hakimo AI India Private Limited</div><p>Supporting AI-powered physical security operations and enterprise surveillance infrastructure.</p><ul><li>Manage and troubleshoot surveillance environments involving NVRs, RTSP streams, Linux-based appliances and remote connectivity.</li><li>Investigate camera availability, network reliability and monitoring-impacting incidents; coordinate with customers to restore service.</li><li>Work with monitoring and connectivity tools including Grafana, Tailscale, FRP, TeamViewer and New Relic.</li><li>Build and improve operational automation and reporting workflows to make monitoring more efficient.</li></ul></div>
+          </article>
+          <article class="role">
+            <div class="date">PREVIOUS EXPERIENCE</div>
+            <div><h3>IT / Technology Operations</h3><div class="company">Lightfury Games</div><p>Earlier experience in IT operations and technical support. Further role details can be added once the exact title, dates and responsibilities are confirmed.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="work">
+        <div class="section-head"><div><div class="eyebrow">03 / Selected work</div><h2>Solving operational problems.</h2></div><p class="section-note">Examples of practical engineering work and workflows drawn from day-to-day infrastructure operations.</p></div>
+        <div class="projects">
+          <article class="project"><div class="num">PROJECT / 01</div><h3>Camera Offline Reporting Automation</h3><p>Automated the collection and processing of disconnected-camera data from Grafana's MySQL datasource, with deduplication and structured Google Sheets reporting.</p><div class="stack">PYTHON · MYSQL · GRAFANA · GOOGLE SHEETS</div></article>
+          <article class="project"><div class="num">PROJECT / 02</div><h3>Infrastructure Monitoring</h3><p>Operational troubleshooting across remote appliances, connectivity tools and monitoring systems to investigate availability and reliability issues.</p><div class="stack">LINUX · TAILSCALE · FRP · NEW RELIC</div></article>
+          <article class="project"><div class="num">PROJECT / 03</div><h3>Surveillance Systems Support</h3><p>Hands-on diagnosis of NVRs, IP cameras, RTSP streams and network-related incidents in distributed camera environments.</p><div class="stack">NVR · RTSP · NETWORKING · INCIDENT RESPONSE</div></article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="callout">
+          <div><div class="eyebrow">04 / Connect</div><h2>Let's make technology more reliable.</h2><p>Open to conversations around IT infrastructure, IT operations, network engineering and customer engineering opportunities.</p></div>
+          <a class="btn primary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> Darshan Gowda</span><span>Built with curiosity, ownership and a reliability-first mindset.</span><span><a href="https://github.com/darshan-gowda1995">GitHub ↗</a></span></footer>
+  </div>
+  <script>
+    const intro = "I am Darshan Gowda, a Senior Customer Engineer at Hakimo AI with 6–8 years of IT experience across infrastructure operations, network troubleshooting, enterprise technology, physical security systems and automation. I work with Linux appliances, NVRs, IP cameras, RTSP, Grafana, Python, MySQL, Tailscale and FRP, with a focus on reliable systems, customer outcomes and operational efficiency.";
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("copyIntro").addEventListener("click", async () => {
+      const button = document.getElementById("copyIntro");
+      try { await navigator.clipboard.writeText(intro); button.textContent = "Copied ✓"; }
+      catch { button.textContent = "Copy unavailable"; }
+      setTimeout(() => button.textContent = "Copy profile intro ⧉", 2200);
+    });
+  </script>
+</body>
+</html>
