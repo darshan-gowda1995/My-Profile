@@ -90,8 +90,17 @@ img{max-width:100%;display:block}
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinA 6s linear infinite;z-index:2}
 @property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
 @keyframes spinA{to{--a:360deg}}
-.pop{position:absolute;left:21%;right:21%;bottom:21%;top:2%;overflow:hidden;border-radius:0 0 999px 999px;z-index:1}
-.pop img{position:absolute;left:50%;bottom:-6%;height:100%;width:auto;max-width:none;transform:translateX(-50%);filter:drop-shadow(0 10px 30px #000c)}
+.core{position:absolute;inset:21%;border-radius:50%;overflow:hidden;z-index:1;display:grid;place-items:center}
+.core .sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,#5ef2c600 0deg,#5ef2c600 300deg,#5ef2c655 360deg);animation:spin 4s linear infinite}
+.core .grid{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,#ffffff00 0 34px,#5ef2c61f 35px 36px),linear-gradient(#5ef2c614,#5ef2c614) center/1px 100% no-repeat,linear-gradient(#5ef2c614,#5ef2c614) center/100% 1px no-repeat}
+.core .blip{position:absolute;width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint);animation:blip 4s ease-out infinite}
+@keyframes blip{0%,100%{opacity:0;transform:scale(.4)}10%{opacity:1;transform:scale(1.3)}60%{opacity:.2}}
+.core .emblem{position:relative;display:grid;place-items:center;gap:6px;text-align:center}
+.core .emblem svg{width:clamp(64px,9vw,104px);height:auto;filter:drop-shadow(0 0 22px #5ef2c688);animation:breathe 3.2s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.06);filter:drop-shadow(0 0 34px #38bdf8aa)}}
+.core .emblem b{font:700 clamp(26px,3.4vw,40px)/1 var(--sans);letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.core .emblem span{font:11px var(--mono);letter-spacing:.2em;color:#9fb3c8}
+.core .emblem span i{font-style:normal;color:var(--mint)}
 .orbiter{position:absolute;inset:0;z-index:3;animation:spin 36s linear infinite}
 .orbiter.o2{inset:13%;animation-duration:26s;animation-direction:reverse}
 .planet{position:absolute;width:52px;height:52px;margin:-26px;border-radius:15px;display:grid;place-items:center;background:#0b1320ee;border:1px solid #ffffff1f;box-shadow:0 10px 30px #0008;backdrop-filter:blur(8px)}
@@ -299,7 +308,12 @@ footer a:hover{color:var(--mint)}
   <div class="stage" aria-hidden="true">
     <div class="ring r1"></div><div class="ring r2"></div>
     <div class="halo"></div>
-    <div class="disc"></div><div class="pop"><img src="assets/darshan-portrait.webp" alt="" width="720" height="926"></div>
+    <div class="disc"></div>
+    <div class="core"><div class="grid"></div><div class="sweep"></div>
+      <i class="blip" style="left:28%;top:30%"></i><i class="blip" style="left:70%;top:38%;animation-delay:-1.3s"></i><i class="blip" style="left:58%;top:74%;animation-delay:-2.6s"></i>
+      <div class="emblem"><svg viewBox="0 0 64 72" fill="none"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ef2c6"/><stop offset=".5" stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><path d="M32 3 6 13v19c0 17 11 30 26 37 15-7 26-20 26-37V13z" stroke="url(#sg)" stroke-width="3" fill="#5ef2c60f"/><path d="m21 36 8 8 15-16" stroke="url(#sg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <b>DN</b><span>STATUS · <i>SECURE</i></span></div>
+    </div>
     <div class="orbiter o1" data-orbit="fortinet,cisco,crowdstrike,sentinelone,sophos"></div>
     <div class="orbiter o2" data-orbit="python,grafana,linux,tailscale"></div>
     <div class="chip c1">🛡️ Network <b>Security</b></div>
