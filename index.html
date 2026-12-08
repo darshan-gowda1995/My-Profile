@@ -1,97 +1,635 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#070811">
-<meta name="description" content="Darshan N — IT infrastructure, network security, MDM, EDR and enterprise technology operations.">
-<title>Darshan N — IT Infrastructure & Cybersecurity</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#05080f">
+<title>Darshan N — IT Infrastructure & Security Engineer</title>
+<meta name="description" content="Darshan N — Senior Customer Engineer at Hakimo. IT infrastructure, network security (FortiGate, Sophos, Cisco), MDM, EDR (CrowdStrike, SentinelOne, Sophos), surveillance systems and automation.">
+<meta property="og:title" content="Darshan N — IT Infrastructure & Security Engineer">
+<meta property="og:description" content="Office infrastructure, firewalls, MDM, EDR, surveillance systems and automation — built for uptime.">
+<meta property="og:image" content="assets/darshan-avatar.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2305080f'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%235ef2c6'%3EDN%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#070811;--panel:#111323;--panel2:#171a30;--ink:#f4f5ff;--muted:#9b9db8;--line:#2b2d48;--aqua:#65f4db;--violet:#9d8cff;--pink:#ff72c6;--gold:#ffc879;--mono:'DM Mono',monospace;--sans:'Space Grotesk',sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 75% 12%,#4535a33d,transparent 33%),radial-gradient(ellipse at 12% 48%,#087d7830,transparent 34%),radial-gradient(ellipse at 80% 85%,#a02d7c20,transparent 35%),#070811}body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.14;background-image:linear-gradient(#b9b9ff12 1px,transparent 1px),linear-gradient(90deg,#b9b9ff12 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 88%)}
-a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1240px,calc(100% - 48px));margin:auto}.mono,.eyebrow,.micro,.chip,.section-id{font-family:var(--mono)}
-header{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}.brand{font-size:23px;font-weight:700;letter-spacing:-.08em}.brand b{color:var(--aqua)}nav{display:flex;gap:27px;align-items:center}nav a{font-size:12px;color:var(--muted)}nav a:hover{color:var(--aqua)}.nav-cta{padding:9px 14px;border:1px solid #65f4db77;border-radius:4px;color:var(--aqua)}
-.hero{min-height:760px;display:grid;grid-template-columns:.88fr 1.12fr;align-items:center;gap:24px;padding:65px 0 90px;position:relative}.eyebrow{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:var(--aqua)}.eyebrow:before{content:"";display:inline-block;width:24px;height:1px;background:var(--aqua);margin:0 10px 3px 0}.hero h1{font-size:clamp(55px,7.3vw,100px);line-height:.9;letter-spacing:-.09em;margin:24px 0}.hero h1 .outline{color:transparent;-webkit-text-stroke:1px #f3f2ff}.hero h1 .glow{color:var(--aqua);text-shadow:0 0 35px #65f4db45}.hero p{font-size:15px;color:#b8b9d0;max-width:520px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 17px;border:1px solid #ffffff30;border-radius:5px;font-size:11px;font-weight:700;transition:.25s}.btn:hover{transform:translateY(-4px);box-shadow:0 10px 35px #65f4db22}.btn.primary{background:var(--aqua);color:#07100f;border-color:var(--aqua)}.status{display:flex;align-items:center;gap:10px;margin-top:33px;color:#a6abc0;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}.live{width:7px;height:7px;background:#78ffac;border-radius:50%;box-shadow:0 0 0 6px #78ffac20;animation:ping 1.8s infinite}@keyframes ping{50%{box-shadow:0 0 0 11px #78ffac00}}
-.hero-stage{height:610px;position:relative;display:grid;place-items:center;isolation:isolate}.stage-grid{position:absolute;inset:6% 0 2%;background:radial-gradient(ellipse at center,#27234b99,transparent 66%);transform:perspective(600px) rotateX(58deg) translateY(100px);border:1px solid #9d8cff24;border-radius:50%}.portrait-halo{position:absolute;width:360px;height:460px;border-radius:50%;background:radial-gradient(ellipse,#a18aff2b,transparent 67%);filter:blur(15px);right:11%;top:4%}.portrait{height:88%;max-width:64%;object-fit:contain;object-position:center bottom;position:absolute;right:13%;bottom:0;z-index:4;filter:drop-shadow(0 20px 45px #000c);animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-12px)}}
-.ring{position:absolute;border:1px solid #9d8cff55;border-radius:50%;width:430px;height:430px;right:9%;top:11%;animation:spin 30s linear infinite}.ring:before,.ring:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--aqua);box-shadow:0 0 18px var(--aqua);top:50%;left:-5px}.ring:after{left:auto;right:-5px;background:var(--pink);box-shadow:0 0 18px var(--pink)}.ring.r2{width:520px;height:520px;right:3%;top:4%;border-style:dashed;border-color:#65f4db35;animation-direction:reverse;animation-duration:55s}@keyframes spin{to{transform:rotate(360deg)}}
-.float-card{position:absolute;z-index:6;padding:11px 13px;background:#111326e8;border:1px solid #ffffff2a;border-radius:6px;box-shadow:0 12px 40px #0009;backdrop-filter:blur(12px);font:9px var(--mono);color:#c8c9df;animation:drift 5s ease-in-out infinite}.float-card b{display:block;color:var(--aqua);font-size:11px;margin-top:3px}.float-card.f1{top:9%;left:1%}.float-card.f2{right:0;top:27%;animation-delay:-1.4s}.float-card.f3{left:0;bottom:16%;animation-delay:-2.5s}.float-card.f4{right:3%;bottom:9%;animation-delay:-3s}@keyframes drift{50%{transform:translateY(-10px) rotate(1deg)}}
-.stage-device{position:absolute;z-index:3;left:3%;bottom:10%;width:210px;filter:drop-shadow(0 20px 24px #0009);animation:deviceFloat 6s ease-in-out infinite}@keyframes deviceFloat{50%{transform:translateY(-9px) rotate(-2deg)}}.device-line{stroke-dasharray:5 9;animation:dash 2s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}
-.scroll{position:absolute;bottom:28px;left:0;color:#71738f;font:9px var(--mono);letter-spacing:.18em}
-section{padding:90px 0;border-top:1px solid #ffffff14}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}.section-head h2{font-size:clamp(32px,4.5vw,56px);letter-spacing:-.075em;line-height:1;margin:12px 0 0}.section-head p{font-size:12px;color:var(--muted);max-width:380px;margin:0}.section-id{color:#686a89;font-size:10px}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:#0c0e1c}.metric{padding:23px;border-right:1px solid var(--line)}.metric:last-child{border:0}.metric strong{font-size:29px;letter-spacing:-.07em;color:var(--aqua);display:block}.metric span{font:9px var(--mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
-.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product-card{background:linear-gradient(145deg,#171a30,#0d1020);border:1px solid #353553;border-radius:8px;overflow:hidden;min-height:330px;position:relative;transition:.35s}.product-card:hover{transform:translateY(-9px);border-color:#65f4db88;box-shadow:0 22px 55px #0008,0 0 30px #65f4db12}.product-art{height:195px;display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at 50% 55%,#7163bb24,transparent 65%);overflow:hidden}.product-art:after{content:"";position:absolute;inset:auto 15% 17px;height:20px;border-radius:50%;background:#0009;filter:blur(12px)}.product-copy{padding:18px 20px 22px}.product-copy h3{margin:0 0 6px;font-size:16px}.product-copy p{font-size:11px;color:var(--muted);margin:0}.product-meta{font:9px var(--mono);color:var(--aqua);margin-top:12px;letter-spacing:.08em}
-.firewall{width:220px;animation:floatProduct 5s ease-in-out infinite;filter:drop-shadow(0 16px 18px #0008)}.switch{width:245px;animation:floatProduct 5.8s ease-in-out infinite -1s}.ap{width:170px;animation:floatProduct 5.2s ease-in-out infinite -2s}.laptop{width:220px;animation:floatProduct 6s ease-in-out infinite -1.6s}.shield{width:140px;animation:floatProduct 4.8s ease-in-out infinite -2.4s}.server{width:160px;animation:floatProduct 5.5s ease-in-out infinite -1.2s}@keyframes floatProduct{50%{transform:translateY(-11px) rotate(1deg)}}
-.glow-dot{filter:drop-shadow(0 0 5px #65f4db)}.product-card:hover .glow-dot{filter:drop-shadow(0 0 10px #65f4db)}
-.capabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.cap{padding:23px;background:#111323;border:1px solid #2d304b;position:relative;overflow:hidden;transition:.3s}.cap:hover{border-color:#9d8cff;transform:translateY(-5px)}.cap .symbol{font-size:22px;color:var(--violet)}.cap h3{font-size:15px;margin:13px 0 7px}.cap p{font-size:11px;color:var(--muted);margin:0}
-.brand-wall{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.brand{display:flex;align-items:center;justify-content:center;gap:10px;padding:17px 10px;border:1px solid #30314c;background:#101222;color:#c9c9dd;font-size:12px;font-weight:700;transition:.25s}.brand:hover{color:var(--aqua);border-color:var(--aqua);background:#161a2c;transform:scale(1.03)}.brand svg{width:24px;height:24px;flex:none}
-.timeline{display:grid;gap:13px}.job{display:grid;grid-template-columns:180px 1fr;gap:26px;padding:26px;background:#111323;border:1px solid #2c2e48}.job-date{font:10px var(--mono);color:var(--aqua)}.job h3{font-size:19px;margin:0}.company{font-size:12px;color:#d9d9eb;font-weight:700;margin:4px 0 12px}.job p,.job li{font-size:11px;color:var(--muted)}.job ul{padding-left:17px;margin:10px 0 0}.job li{padding:3px 0}
-.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.project{padding:22px;min-height:220px;background:#111323;border:1px solid #30314b;display:flex;flex-direction:column;transition:.3s}.project:hover{transform:translateY(-6px);border-color:var(--pink)}.project .no{font:10px var(--mono);color:var(--pink)}.project h3{font-size:16px;margin:20px 0 8px}.project p{font-size:11px;color:var(--muted);margin:0}.project small{font:9px var(--mono);color:var(--aqua);margin-top:auto;padding-top:18px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:9px;padding:8px 11px;border:1px solid #343650;background:#111323;color:#c2c3d9}.contact-panel{padding:38px;border:1px solid #65f4db65;background:radial-gradient(ellipse at 85% 15%,#65f4db1c,transparent 45%),#111323;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact-panel h2{font-size:clamp(30px,4vw,50px);letter-spacing:-.07em;margin:12px 0}.contact-panel p{font-size:12px;color:var(--muted);margin:0}
-footer{padding:28px 0 45px;display:flex;justify-content:space-between;gap:15px;color:#777993;font:9px var(--mono)}footer a:hover{color:var(--aqua)}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.show{opacity:1;transform:none}
-@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:55px}.hero-stage{height:560px}.portrait{max-width:60%;right:20%}.ring{right:17%}.ring.r2{right:10%}.stage-device{left:9%}.showcase,.capabilities,.project-grid{grid-template-columns:repeat(2,1fr)}.brand-wall{grid-template-columns:repeat(3,1fr)}.section-head{align-items:start;flex-direction:column}}
-@media(max-width:580px){.wrap{width:calc(100% - 30px)}header{height:68px}nav{gap:14px}nav a{font-size:10px}nav a:nth-child(2),nav a:nth-child(3){display:none}.hero{padding:55px 0 65px}.hero h1{font-size:61px}.hero-stage{height:390px}.portrait{height:91%;max-width:65%;right:17%}.ring{width:285px;height:285px;right:8%;top:10%}.ring.r2{width:335px;height:335px;right:1%;top:4%}.portrait-halo{width:260px;height:310px;right:8%}.stage-device{width:135px;left:0;bottom:8%}.float-card{font-size:7px;padding:7px}.float-card.f1{top:4%}.float-card.f2{top:20%}.float-card.f3{bottom:10%}.float-card.f4{bottom:4%}.metrics{grid-template-columns:repeat(2,1fr)}.metric{padding:15px}.metric:nth-child(2){border-right:0}.metric:nth-child(-n+2){border-bottom:1px solid var(--line)}.metric strong{font-size:23px}.showcase,.capabilities,.project-grid{grid-template-columns:1fr}.product-art{height:180px}.brand-wall{grid-template-columns:repeat(2,1fr)}.job{grid-template-columns:1fr;gap:8px;padding:20px}section{padding:65px 0}.contact-panel{display:block;padding:25px}.contact-panel .btn{margin-top:22px}footer{display:block}footer span{display:block;margin:8px 0}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+:root{
+  --bg:#05080f;--bg2:#0a101b;--panel:#0d1522cc;--ink:#eef3f8;--muted:#8f9db0;--line:#1d2a3b;
+  --mint:#5ef2c6;--cyan:#38bdf8;--violet:#a78bfa;--pink:#f472b6;--amber:#fbbf24;
+  --grad:linear-gradient(110deg,#5ef2c6,#38bdf8 45%,#a78bfa);
+  --mono:"JetBrains Mono",ui-monospace,monospace;--sans:"Space Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+::selection{background:#5ef2c655}
+.wrap{width:min(1200px,calc(100% - 40px));margin:auto}
+.mono{font-family:var(--mono)}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* background layers */
+#net{position:fixed;inset:0;z-index:-3;width:100%;height:100%}
+.aurora{position:fixed;inset:-20%;z-index:-4;background:
+  radial-gradient(40% 35% at 80% 10%,#38bdf826,transparent 70%),
+  radial-gradient(35% 30% at 10% 40%,#a78bfa1f,transparent 70%),
+  radial-gradient(40% 35% at 60% 90%,#5ef2c61a,transparent 70%),var(--bg);
+  animation:aur 22s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate3d(-4%,3%,0) rotate(6deg)}}
+.cursor-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:-1;left:0;top:0;
+  background:radial-gradient(circle,#38bdf814,transparent 65%);transform:translate(-50%,-50%);transition:opacity .3s}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--grad);z-index:100;box-shadow:0 0 12px #38bdf8}
+
+/* nav */
+.topbar{position:sticky;top:14px;z-index:50;margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:10px 12px 10px 18px;border:1px solid #ffffff14;border-radius:16px;background:#070c16b3;backdrop-filter:blur(16px) saturate(140%)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em}
+.logo-mark{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--grad);color:#05080f;font:700 13px var(--mono)}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{font-size:13px;color:var(--muted);padding:8px 12px;border-radius:10px;transition:.2s}
+.nav a:hover,.nav a.active{color:var(--ink);background:#ffffff0d}
+.nav .cta{color:#05080f;background:var(--mint);font-weight:600}
+.nav .cta:hover{background:#8ff7d8;color:#05080f}
+
+/* hero */
+.hero{min-height:calc(100vh - 80px);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding:50px 0 70px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border:1px solid #5ef2c633;border-radius:999px;background:#5ef2c60d;font:12px var(--mono);color:#bdf9e6}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 #5ef2c6aa;animation:ping 1.8s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px #5ef2c600}100%{box-shadow:0 0 0 0 #5ef2c600}}
+.hero h1{font-size:clamp(40px,5.6vw,76px);line-height:1;letter-spacing:-.045em;margin:22px 0 14px;font-weight:700}
+.hero h1 .wave{display:inline-block;animation:wave 2.4s ease-in-out infinite;transform-origin:70% 70%}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(14deg)}20%{transform:rotate(-8deg)}40%{transform:rotate(-4deg)}50%{transform:rotate(10deg)}}
+.typed{font:500 clamp(17px,2.1vw,24px) var(--mono);color:#cfe1f2;min-height:1.6em}
+.typed .t{color:var(--mint)}
+.typed .caret{display:inline-block;width:.55em;height:1.1em;background:var(--mint);vertical-align:-.15em;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.intro{font-size:17px;color:#a9b7c8;max-width:580px;margin:18px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border-radius:12px;border:1px solid #ffffff1f;font-weight:600;font-size:14px;cursor:pointer;transition:transform .25s,box-shadow .25s,border-color .25s;background:#ffffff08}
+.btn svg{width:18px;height:18px}
+.btn:hover{border-color:#5ef2c680;box-shadow:0 10px 30px -10px #38bdf866}
+.btn.primary{background:var(--grad);color:#04121a;border:0}
+.btn.primary:hover{box-shadow:0 14px 40px -10px #5ef2c6aa}
+.socials{display:flex;gap:10px;margin-top:28px}
+.socials a{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;border:1px solid #ffffff1a;background:#ffffff06;transition:.25s}
+.socials a:hover{transform:translateY(-4px);border-color:var(--mint);color:var(--mint)}
+.socials svg{width:18px;height:18px;fill:currentColor}
+
+/* portrait + orbit */
+.stage{position:relative;aspect-ratio:1;width:min(520px,100%);margin:auto;display:grid;place-items:center}
+.ring{position:absolute;border-radius:50%;border:1px dashed #ffffff1c}
+.ring.r1{inset:0;animation:spin 60s linear infinite}
+.ring.r2{inset:13%;border-style:solid;border-color:#ffffff10;animation:spin 40s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.halo{position:absolute;inset:20%;border-radius:50%;background:conic-gradient(from 0deg,#5ef2c6,#38bdf8,#a78bfa,#f472b6,#5ef2c6);filter:blur(36px);opacity:.45;animation:spin 14s linear infinite}
+.disc{position:absolute;inset:21%;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 30%,#18304a,#0a1220 70%);border:1px solid #ffffff22;box-shadow:inset 0 0 60px #000a}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;padding:2px;background:conic-gradient(from var(--a,0deg),#5ef2c6,transparent 30%,#a78bfa 55%,transparent 80%,#5ef2c6);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinA 6s linear infinite;z-index:2}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes spinA{to{--a:360deg}}
+.pop{position:absolute;left:21%;right:21%;bottom:21%;top:2%;overflow:hidden;border-radius:0 0 999px 999px;z-index:1}
+.pop img{position:absolute;left:50%;bottom:-6%;height:100%;width:auto;max-width:none;transform:translateX(-50%);filter:drop-shadow(0 10px 30px #000c)}
+.orbiter{position:absolute;inset:0;z-index:3;animation:spin 36s linear infinite}
+.orbiter.o2{inset:13%;animation-duration:26s;animation-direction:reverse}
+.planet{position:absolute;width:52px;height:52px;margin:-26px;border-radius:15px;display:grid;place-items:center;background:#0b1320ee;border:1px solid #ffffff1f;box-shadow:0 10px 30px #0008;backdrop-filter:blur(8px)}
+.planet svg{width:26px;height:26px}
+.planet .up{display:grid;place-items:center;animation:spin 36s linear infinite reverse}
+.o2 .planet .up{animation-duration:26s;animation-direction:normal}
+.planet:hover{border-color:var(--mint)}
+.chip{position:absolute;z-index:4;display:flex;align-items:center;gap:8px;padding:9px 12px;border-radius:12px;background:#0b1320e6;border:1px solid #ffffff1f;font:11px var(--mono);backdrop-filter:blur(10px);box-shadow:0 12px 30px #0007;animation:bob 5s ease-in-out infinite}
+.chip b{color:var(--mint);font-weight:500}
+.chip.c1{left:-6%;top:30%}.chip.c2{right:-8%;top:62%;animation-delay:-2s}.chip.c3{left:6%;bottom:4%;animation-delay:-3.5s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+/* marquee */
+.marquee{position:relative;overflow:hidden;padding:18px 0;border-block:1px solid #ffffff0f;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:14px;width:max-content;animation:scroll 40s linear infinite}
+.marquee.rev .track{animation-direction:reverse;animation-duration:46s}
+.marquee:hover .track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.logo-pill{display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:12px;border:1px solid #ffffff12;background:#0b1320aa;font-size:14px;font-weight:500;color:#c9d5e3;white-space:nowrap;transition:.25s}
+.logo-pill svg{width:22px;height:22px}
+.logo-pill:hover{border-color:var(--c);color:#fff;box-shadow:0 0 24px -6px var(--c)}
+
+/* sections */
+section{padding:100px 0;position:relative}
+.head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:42px;flex-wrap:wrap}
+.kicker{font:12px var(--mono);color:var(--mint);letter-spacing:.14em;text-transform:uppercase}
+.kicker::before{content:"// "}
+.head h2{font-size:clamp(32px,4.6vw,54px);letter-spacing:-.04em;line-height:1.05;margin:10px 0 0}
+.head p{max-width:400px;color:var(--muted);margin:0}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.glass{border:1px solid #ffffff12;background:linear-gradient(160deg,#101b2bcc,#0a111ccc);border-radius:20px;backdrop-filter:blur(10px)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.stat{padding:24px;position:relative;overflow:hidden}
+.stat strong{display:block;font-size:44px;line-height:1;letter-spacing:-.04em}
+.stat span{display:block;margin-top:10px;color:var(--muted);font-size:13px}
+
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}
+.profile-card{padding:26px;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;position:relative}
+.profile-card .ph{position:relative;width:100%;height:330px;display:flex;justify-content:center;align-items:flex-end;border-radius:16px;background:radial-gradient(circle at 50% 75%,#38bdf833,transparent 60%),linear-gradient(180deg,#0f1c2e,#0a1220);overflow:hidden}
+.profile-card .ph img{height:100%;width:auto;object-fit:contain;filter:drop-shadow(0 20px 30px #000a)}
+.profile-card h3{margin:18px 0 2px;font-size:22px}
+.profile-card .role{color:var(--muted);font-size:14px}
+.kv{width:100%;margin-top:16px;display:grid;gap:8px;text-align:left;font:12px var(--mono)}
+.kv div{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:10px;background:#ffffff06;border:1px solid #ffffff0d}
+.kv span:first-child{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{position:relative;padding:22px;border-radius:18px;border:1px solid #ffffff12;background:#0c1422cc;overflow:hidden;transform-style:preserve-3d;transition:transform .2s ease,border-color .3s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),#5ef2c61f,transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:#5ef2c64d}
+.card:hover::before{opacity:1}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#5ef2c622,#a78bfa22);border:1px solid #ffffff17}
+.ico svg{width:22px;height:22px;stroke:var(--mint);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:17px;margin:16px 0 6px}
+.card p{font-size:14px;color:var(--muted);margin:0}
+
+/* topology */
+.topo{padding:18px;display:grid;grid-template-columns:1fr 300px;gap:18px;align-items:stretch}
+.topo svg{width:100%;height:auto;display:block}
+.topo .link{stroke:#2a3c55;stroke-width:2;fill:none}
+.topo .flow{stroke:url(#flowGrad);stroke-width:2;fill:none;stroke-dasharray:6 10;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+.node{cursor:pointer}
+.node rect{fill:#0c1626;stroke:#2c4260;stroke-width:1.5;transition:.25s}
+.node:hover rect,.node.on rect{stroke:var(--mint);fill:#0f2030;filter:drop-shadow(0 0 12px #5ef2c666)}
+.node text{fill:#dce7f3;font:600 13px var(--sans)}
+.node .sub{fill:#7f90a6;font:10px var(--mono)}
+.pkt{filter:drop-shadow(0 0 6px currentColor)}
+.info{padding:22px;border-radius:16px;background:#ffffff05;border:1px solid #ffffff10;display:flex;flex-direction:column}
+.info .tagline{font:11px var(--mono);color:var(--mint);letter-spacing:.1em}
+.info h3{margin:8px 0;font-size:22px}
+.info p{color:var(--muted);font-size:14px;margin:0 0 14px}
+.info .mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.info .mini span{font:11px var(--mono);padding:5px 9px;border-radius:8px;background:#5ef2c612;color:#bdf9e6;border:1px solid #5ef2c626}
+.hint{font:11px var(--mono);color:#5f7088;margin-top:10px}
+
+/* stack grid */
+.stack{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.group{padding:20px}
+.group h4{margin:0 0 14px;font:12px var(--mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;border-radius:14px;border:1px solid #ffffff0f;background:#ffffff04;font-size:12px;color:#c5d1de;text-align:center;transition:.25s}
+.tile svg{width:30px;height:30px;transition:transform .3s}
+.tile:hover{border-color:var(--c);background:color-mix(in srgb,var(--c) 10%,transparent);box-shadow:0 0 30px -10px var(--c)}
+.tile:hover svg{transform:scale(1.15) rotate(-6deg)}
+
+/* timeline */
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:#1b2838}
+.timeline .bar{position:absolute;left:9px;top:8px;width:2px;height:0;background:var(--grad);box-shadow:0 0 12px #38bdf8;transition:height .2s linear}
+.job{position:relative;padding:26px;margin-bottom:18px}
+.job::before{content:"";position:absolute;left:-31px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--mint);box-shadow:0 0 0 4px #5ef2c61a}
+.job .date{font:12px var(--mono);color:var(--mint)}
+.job h3{margin:6px 0 2px;font-size:22px}
+.job .co{display:flex;align-items:center;gap:8px;color:#d5dfeb;font-weight:600}
+.job .co i{font-style:normal;font:11px var(--mono);color:var(--muted);padding:3px 8px;border:1px solid #ffffff17;border-radius:999px}
+.job p,.job li{color:var(--muted);font-size:14.5px}
+.job ul{margin:12px 0 0;padding-left:18px}
+.job li{margin:5px 0}
+.job li::marker{color:var(--mint)}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.pills span{display:inline-flex;align-items:center;gap:6px;font:11px var(--mono);padding:5px 9px;border-radius:8px;background:#ffffff08;border:1px solid #ffffff12;color:#c9d6e4}
+.pills svg{width:13px;height:13px}
+
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filter{padding:9px 14px;border-radius:10px;border:1px solid #ffffff17;background:#ffffff05;color:var(--muted);font:12px var(--mono);cursor:pointer;transition:.2s}
+.filter:hover{color:var(--ink)}
+.filter.active{background:var(--mint);color:#05080f;border-color:var(--mint)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.project{display:flex;flex-direction:column;min-height:270px}
+.project[hidden]{display:none}
+.project .top{display:flex;justify-content:space-between;align-items:center}
+.project .num{font:12px var(--mono);color:var(--mint)}
+.project .icons{display:flex;gap:6px}
+.project .icons svg{width:20px;height:20px;opacity:.85}
+.project .foot{margin-top:auto;padding-top:16px;font:11px var(--mono);color:#6f8199;letter-spacing:.04em}
+
+/* terminal */
+.term{border-radius:16px;overflow:hidden;border:1px solid #ffffff17;background:#060a12f2;box-shadow:0 30px 80px -30px #000, 0 0 0 1px #00000060;font:14px/1.65 var(--mono)}
+.term-bar{display:flex;align-items:center;gap:8px;padding:12px 16px;background:#0d1522;border-bottom:1px solid #ffffff10}
+.term-bar i{width:12px;height:12px;border-radius:50%;display:block}
+.term-bar span{margin-left:10px;color:#6f8199;font-size:12px}
+.term-body{height:360px;overflow:auto;padding:16px 18px;cursor:text}
+.term-body .ln{white-space:pre-wrap;word-break:break-word}
+.p-user{color:var(--mint)}.p-path{color:var(--cyan)}.dim{color:#6f8199}.ok{color:#86efac}.warn{color:var(--amber)}.vio{color:var(--violet)}
+.term-in{display:flex;gap:8px}
+.term-in input{flex:1;background:transparent;border:0;outline:0;color:var(--ink);font:inherit;caret-color:var(--mint);min-width:0}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.quick button{font:12px var(--mono);padding:7px 11px;border-radius:9px;border:1px solid #ffffff17;background:#ffffff05;color:#bcd0e3;cursor:pointer;transition:.2s}
+.quick button:hover{border-color:var(--mint);color:var(--mint)}
+
+/* contact */
+.contact{position:relative;overflow:hidden;text-align:center;padding:70px 30px}
+.contact::before{content:"";position:absolute;inset:-50%;background:conic-gradient(from 0deg,transparent,#5ef2c622,transparent 30%,#a78bfa22,transparent 60%);animation:spin 18s linear infinite;z-index:-1}
+.contact h2{font-size:clamp(34px,5.5vw,66px);letter-spacing:-.045em;line-height:1.02;margin:14px 0}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto 28px}
+.contact .actions{justify-content:center}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:30px 0 50px;color:#61728a;font:12px var(--mono)}
+footer a:hover{color:var(--mint)}
+
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:auto;text-align:left}
+  .stage{width:min(440px,92%)}
+  .about{grid-template-columns:1fr}
+  .topo{grid-template-columns:1fr}
+  .stack{grid-template-columns:repeat(2,1fr)}
+  .projects{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:640px){
+  .nav a:not(.cta){display:none}
+  .wrap{width:calc(100% - 28px)}
+  section{padding:70px 0}
+  .cards,.projects,.stack{grid-template-columns:1fr}
+  .stat strong{font-size:34px}
+  .planet{width:42px;height:42px;margin:-21px;border-radius:12px}.planet svg{width:20px;height:20px}
+  .chip{font-size:10px;padding:7px 9px}.chip.c1{left:-2%}.chip.c2{right:-2%}
+  .timeline{padding-left:26px}.job::before{left:-23px}.timeline::before,.timeline .bar{left:5px}
+  .term-body{height:320px;font-size:12.5px}
+  .svgwrap{overflow-x:auto;margin:0 -8px}.svgwrap svg{min-width:640px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
 </style>
 </head>
-<body><div class="wrap">
-<header><a class="brand" href="#home">DARSHAN<b>.</b>N</a><nav><a href="#home">Home</a><a href="#capabilities">Expertise</a><a href="#stack">Tech stack</a><a href="#experience">Experience</a><a href="#contact" class="nav-cta">Let's connect ↗</a></nav></header>
+<body>
+<div class="aurora"></div>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
+
+<div class="wrap">
+<header class="topbar">
+  <a class="logo" href="#home"><span class="logo-mark">DN</span><span>Darshan N</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="#about">About</a><a href="#network">Network</a><a href="#stack">Stack</a><a href="#experience">Experience</a><a href="#work">Work</a><a href="#terminal">Terminal</a>
+    <a class="cta" href="#contact">Let's talk</a>
+  </nav>
+</header>
+
 <main>
-<section class="hero" id="home" style="border:0">
-<div><div class="eyebrow">IT infrastructure / Cybersecurity / Automation</div><h1>Building<br><span class="outline">secure</span><br><em class="glow">digital worlds.</em></h1><p>I build and support the technology behind modern workplaces — from office networks and next-gen firewalls to managed endpoints, EDR platforms and AI-powered security operations.</p><div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/darshan-n1995" target="_blank" rel="noreferrer">CONNECT WITH ME ↗</a><a class="btn" href="#showcase">EXPLORE MY WORLD ↓</a></div><div class="status"><i class="live"></i> SENIOR CUSTOMER ENGINEER · HAKIMO AI</div></div>
-<div class="hero-stage"><div class="stage-grid"></div><div class="portrait-halo"></div><div class="ring"></div><div class="ring r2"></div>
-<svg class="stage-device" viewBox="0 0 260 180" aria-label="Animated firewall appliance illustration"><defs><linearGradient id="fw" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#39456d"/><stop offset="1" stop-color="#151b36"/></linearGradient><linearGradient id="fwtop"><stop stop-color="#6978aa"/><stop offset="1" stop-color="#313d67"/></linearGradient></defs><path d="M22 55 179 25 244 61 87 96Z" fill="url(#fwtop)" stroke="#9d8cff"/><path d="M22 55 87 96 87 151 22 112Z" fill="#202744" stroke="#6d78a4"/><path d="M87 96 244 61 244 117 87 151Z" fill="url(#fw)" stroke="#9d8cff"/><g fill="#65f4db"><circle cx="111" cy="119" r="3" class="glow-dot"/><circle cx="125" cy="116" r="3"/><circle cx="139" cy="113" r="3"/><circle cx="153" cy="110" r="3"/></g><g stroke="#9d8cff" stroke-width="2"><path d="M181 90h13m-13 7h13m-13 7h13m-13 7h13"/></g><text x="108" y="75" fill="#f3f2ff" font-size="12" font-family="monospace" font-weight="bold">SECURE GATEWAY</text><path d="M18 130h48" stroke="#65f4db" stroke-width="2" class="device-line"/></svg>
-<img class="portrait" src="assets/darshan-portrait.webp" alt="Darshan N — professional portrait">
-<div class="float-card f1">PERIMETER DEFENCE<b>FORTIGATE / SOPHOS</b></div><div class="float-card f2">ENDPOINT SECURITY<b>CROWDSTRIKE · SENTINELONE</b></div><div class="float-card f3">NETWORK FABRIC<b>SWITCHING · ENTERPRISE WI-FI</b></div><div class="float-card f4">SYSTEM STATUS<b>● ALL SYSTEMS GO</b></div>
-</div><div class="scroll">SCROLL TO EXPLORE ↓</div>
+<!-- HERO -->
+<section class="hero" id="home" style="padding-top:60px">
+  <div>
+    <span class="badge"><span class="dot"></span>Senior Customer Engineer @ Hakimo</span>
+    <h1>Hi, I'm <span style="white-space:nowrap"><span class="grad">Darshan</span> <span class="wave">👋</span></span></h1>
+    <div class="typed" aria-live="polite"><span class="dim">&gt;</span> <span class="t" id="typed"></span><span class="caret"></span></div>
+    <p class="intro">I turn complex IT environments into dependable operations — from new-office infrastructure and secure enterprise networks to managed endpoints, physical security systems and automation.</p>
+    <div class="actions">
+      <a class="btn primary magnetic" href="https://www.linkedin.com/in/darshan-n1995" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Connect on LinkedIn</a>
+      <a class="btn magnetic" href="#terminal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m4 17 6-5-6-5M12 19h8"/></svg>Open my terminal</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/darshan-n1995" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+      <a href="https://github.com/darshan-gowda1995" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57L9 21.07c-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .31.2.69.82.57A12 12 0 0 0 12 .3"/></svg></a>
+    </div>
+  </div>
+
+  <div class="stage" aria-hidden="true">
+    <div class="ring r1"></div><div class="ring r2"></div>
+    <div class="halo"></div>
+    <div class="disc"></div><div class="pop"><img src="assets/darshan-portrait.webp" alt="" width="720" height="926"></div>
+    <div class="orbiter o1" data-orbit="fortinet,cisco,crowdstrike,sentinelone,sophos"></div>
+    <div class="orbiter o2" data-orbit="python,grafana,linux,tailscale"></div>
+    <div class="chip c1">🛡️ Network <b>Security</b></div>
+    <div class="chip c2">📱 MDM <b>·</b> EDR</div>
+    <div class="chip c3">⚡ Built for <b>uptime</b></div>
+  </div>
 </section>
-<section class="reveal"><div class="section-head"><div><div class="eyebrow">01 / Snapshot</div><h2>Built around uptime.</h2></div><p>Hands-on technology operations with a security-first mindset and a focus on reliable user experiences.</p></div><div class="metrics"><div class="metric"><strong>6–8</strong><span>Years IT experience</span></div><div class="metric"><strong>360°</strong><span>Infrastructure ownership</span></div><div class="metric"><strong>24/7</strong><span>Reliability mindset</span></div><div class="metric"><strong>∞</strong><span>Curiosity to automate</span></div></div></section>
-<section id="showcase" class="reveal"><div class="section-head"><div><div class="eyebrow">02 / The technology lab</div><h2>Hardware. Security. Connectivity.</h2></div><p>A visual tour of the infrastructure ecosystem I work across. Hover over the devices to bring the lab to life.</p></div>
-<div class="showcase">
-<article class="product-card"><div class="product-art"><svg class="firewall" viewBox="0 0 260 180" role="img" aria-label="Firewall appliance illustration"><defs><linearGradient id="fa" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7664bd"/><stop offset="1" stop-color="#25264b"/></linearGradient></defs><path d="M20 50 188 18 244 49 76 84Z" fill="#7771ba" stroke="#c1b9ff"/><path d="M20 50 76 84 76 139 20 105Z" fill="#282747" stroke="#8e83d4"/><path d="M76 84 244 49 244 104 76 139Z" fill="url(#fa)" stroke="#b4a8ff"/><text x="95" y="73" fill="#fff" font-size="11" font-family="monospace">NEXT-GEN FIREWALL</text><g fill="#65f4db"><circle cx="102" cy="108" r="4" class="glow-dot"/><circle cx="119" cy="105" r="4"/><circle cx="136" cy="101" r="4"/><circle cx="153" cy="98" r="4"/></g><g stroke="#c8c0ff" stroke-width="2"><path d="M181 87h35m-35 7h35"/></g><path d="M35 83v13m9-8v13m9-8v13" stroke="#65f4db" stroke-width="2"/></svg></div><div class="product-copy"><h3>Next-gen firewall</h3><p>Network perimeter, policy control, VPN and threat protection.</p><div class="product-meta">FORTINET FORTIGATE · SOPHOS</div></div></article>
-<article class="product-card"><div class="product-art"><svg class="switch" viewBox="0 0 280 170" role="img" aria-label="Enterprise network switch illustration"><defs><linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#586b8f"/><stop offset="1" stop-color="#202d49"/></linearGradient></defs><path d="M20 54 230 29 264 49 54 76Z" fill="#91a5c9" stroke="#d1e2ff"/><path d="M20 54 54 76 54 126 20 103Z" fill="#273653" stroke="#7486a7"/><path d="M54 76 264 49 264 99 54 126Z" fill="url(#sw)" stroke="#a4bbdf"/><g fill="#10192c" stroke="#8ca3c9"><rect x="78" y="84" width="15" height="10" rx="1"/><rect x="99" y="81" width="15" height="10" rx="1"/><rect x="120" y="78" width="15" height="10" rx="1"/><rect x="141" y="75" width="15" height="10" rx="1"/><rect x="162" y="72" width="15" height="10" rx="1"/><rect x="183" y="69" width="15" height="10" rx="1"/><rect x="204" y="66" width="15" height="10" rx="1"/></g><g fill="#65f4db"><circle cx="84" cy="108" r="3"/><circle cx="96" cy="106" r="3"/><circle cx="108" cy="104" r="3"/><circle cx="120" cy="102" r="3"/><circle cx="132" cy="100" r="3"/></g><text x="155" y="94" fill="#fff" font-size="9" font-family="monospace">48 PORT</text></svg></div><div class="product-copy"><h3>Managed network switch</h3><p>Wired connectivity, VLANs, segmentation and device aggregation.</p><div class="product-meta">CISCO · ENTERPRISE SWITCHING</div></div></article>
-<article class="product-card"><div class="product-art"><svg class="ap" viewBox="0 0 190 180" role="img" aria-label="Enterprise wireless access point illustration"><defs><linearGradient id="ap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f2ff"/><stop offset="1" stop-color="#8795ba"/></linearGradient></defs><ellipse cx="95" cy="139" rx="67" ry="17" fill="#0008"/><path d="M25 85Q95 27 165 85L150 118Q95 149 40 118Z" fill="url(#ap)" stroke="#fff"/><ellipse cx="95" cy="85" rx="70" ry="27" fill="#e8edff" stroke="#fff"/><ellipse cx="95" cy="85" rx="5" ry="3" fill="#9d8cff"/><path d="M75 64Q95 47 115 64M63 55Q95 26 127 55" fill="none" stroke="#9d8cff" stroke-width="3" stroke-linecap="round" opacity=".8"/><path d="M51 47Q95 5 139 47" fill="none" stroke="#65f4db" stroke-width="2" stroke-dasharray="4 5" class="device-line"/></svg></div><div class="product-copy"><h3>Enterprise access point</h3><p>Secure wireless coverage, SSIDs, roaming and office connectivity.</p><div class="product-meta">CISCO · ENTERPRISE WI-FI</div></div></article>
-<article class="product-card"><div class="product-art"><svg class="laptop" viewBox="0 0 250 175" role="img" aria-label="Managed laptop illustration"><defs><linearGradient id="lp" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#9c8dff"/><stop offset="1" stop-color="#25294d"/></linearGradient></defs><path d="M56 27Q56 19 66 19H190Q199 19 199 28V112H56Z" fill="#65739c" stroke="#c5d2ff" stroke-width="2"/><rect x="65" y="28" width="125" height="74" rx="3" fill="#10152b"/><path d="M78 84 100 61 116 74 140 45 174 84Z" fill="#65f4db" opacity=".65"/><circle cx="126" cy="38" r="3" fill="#9d8cff"/><path d="M34 116H221L207 132H49Z" fill="url(#lp)" stroke="#b5aaff" stroke-width="2"/><path d="M108 119h40" stroke="#e2e1ff" stroke-width="2"/><rect x="92" y="54" width="68" height="28" rx="5" fill="#191d3a" stroke="#65f4db"/><text x="101" y="71" fill="#65f4db" font-size="9" font-family="monospace">MDM / EDR</text></svg></div><div class="product-copy"><h3>Managed endpoint fleet</h3><p>Enrollment, device policies, compliance, patching and protection.</p><div class="product-meta">MDM · CROWDSTRIKE · SENTINELONE</div></div></article>
-<article class="product-card"><div class="product-art"><svg class="shield" viewBox="0 0 170 180" role="img" aria-label="Endpoint protection shield illustration"><defs><linearGradient id="sh" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff85c8"/><stop offset="1" stop-color="#7b5bcb"/></linearGradient></defs><path d="M85 13 143 35V83Q138 132 85 160Q32 132 27 83V35Z" fill="url(#sh)" stroke="#ffc4e5" stroke-width="2"/><path d="M85 28 128 44V83Q123 118 85 140Q47 118 42 83V44Z" fill="#231c46" stroke="#ffb6dc"/><path d="m63 86 15 15 31-37" fill="none" stroke="#65f4db" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="85" cy="84" r="65" fill="none" stroke="#ff72c6" stroke-dasharray="3 8" class="device-line"/></svg></div><div class="product-copy"><h3>Endpoint protection</h3><p>Detection, response, threat visibility and security posture.</p><div class="product-meta">CROWDSTRIKE · SENTINELONE · SOPHOS</div></div></article>
-<article class="product-card"><div class="product-art"><svg class="server" viewBox="0 0 180 190" role="img" aria-label="Server appliance illustration"><defs><linearGradient id="sv" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#59688d"/><stop offset="1" stop-color="#171d38"/></linearGradient></defs><g stroke="#aeb8ff" stroke-width="2"><path d="M33 30 146 14 160 24 47 42Z" fill="#8494c2"/><path d="M33 30 47 42V159L33 148Z" fill="#263251"/><path d="M47 42 160 24V141L47 159Z" fill="url(#sv)"/></g><g fill="#10162a" stroke="#91a1d4"><rect x="61" y="53" width="81" height="25" rx="3"/><rect x="61" y="85" width="81" height="25" rx="3"/><rect x="61" y="117" width="81" height="25" rx="3"/></g><g fill="#65f4db"><circle cx="72" cy="65" r="3"/><circle cx="72" cy="97" r="3"/><circle cx="72" cy="129" r="3"/></g><g stroke="#aab9ee"><path d="M85 64h43m-43 32h43m-43 32h43"/></g></svg></div><div class="product-copy"><h3>Server & edge appliances</h3><p>Linux appliances, remote access, monitoring and infrastructure health.</p><div class="product-meta">LINUX · NVR · TAILSCALE · FRP</div></div></article>
-</div></section>
-<section id="capabilities" class="reveal"><div class="section-head"><div><div class="eyebrow">03 / Expertise</div><h2>Across the whole stack.</h2></div><p>From the office floor to the network edge, endpoint and cloud-connected operations.</p></div><div class="capabilities">
-<article class="cap"><div class="symbol">⌂</div><h3>New office deployment</h3><p>Plan and roll out IT infrastructure, internet, LAN, wireless, firewalls, switches, user devices and office technology.</p></article>
-<article class="cap"><div class="symbol">◈</div><h3>Firewall & network security</h3><p>Fortinet FortiGate, Sophos and Cisco environments, policy configuration, VPN, VLANs and network troubleshooting.</p></article>
-<article class="cap"><div class="symbol">▣</div><h3>MDM & device lifecycle</h3><p>Device enrollment, profiles, application deployment, access policies, compliance and endpoint lifecycle management.</p></article>
-<article class="cap"><div class="symbol">⬡</div><h3>EDR & threat response</h3><p>CrowdStrike, SentinelOne and Sophos endpoint protection ecosystems, detection, investigation and response.</p></article>
-<article class="cap"><div class="symbol">⌁</div><h3>Monitoring & automation</h3><p>Grafana, MySQL, Python, Google Sheets and reporting workflows for operational visibility.</p></article>
-<article class="cap"><div class="symbol">◉</div><h3>Physical security operations</h3><p>IP cameras, NVRs, RTSP, Linux appliances, remote connectivity and customer incident troubleshooting.</p></article>
-</div></section>
-<section id="stack" class="reveal"><div class="section-head"><div><div class="eyebrow">04 / Technology constellation</div><h2>Tools in my orbit.</h2></div><p>Platforms and technologies across enterprise networking, endpoint protection, monitoring and automation.</p></div>
-<div class="brand-wall">
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M5 7h22v5H5zm0 7h22v5H5zm0 7h22v5H5z" fill="#65f4db"/></svg>Fortinet</div>
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M16 3 29 27H3Z" fill="none" stroke="#ff72c6" stroke-width="3"/><path d="M16 10v9m0 4v1" stroke="#ff72c6" stroke-width="2"/></svg>Sophos</div>
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M16 2 28 9v14l-12 7L4 23V9Z" fill="none" stroke="#65f4db" stroke-width="2"/><circle cx="16" cy="16" r="5" fill="#65f4db"/></svg>Cisco</div>
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M16 2 28 8v9c0 7-5 11-12 13C9 28 4 24 4 17V8Z" fill="none" stroke="#ff72c6" stroke-width="2"/><path d="m10 16 4 4 8-9" fill="none" stroke="#ff72c6" stroke-width="2"/></svg>CrowdStrike</div>
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M16 3 28 16 16 29 4 16Z" fill="none" stroke="#9d8cff" stroke-width="3"/><path d="M16 8v16M8 16h16" stroke="#9d8cff" stroke-width="2"/></svg>SentinelOne</div>
-<div class="brand"><svg viewBox="0 0 32 32"><rect x="5" y="5" width="22" height="22" rx="4" fill="none" stroke="#65f4db" stroke-width="2"/><path d="M10 12h12M10 17h12M10 22h8" stroke="#65f4db" stroke-width="2"/></svg>MDM</div>
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M4 22a17 17 0 0 1 24 0M8 17a11 11 0 0 1 16 0m-12-5a6 6 0 0 1 8 0" fill="none" stroke="#65f4db" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="26" r="2" fill="#65f4db"/></svg>Enterprise Wi-Fi</div>
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M7 7h18v18H7z" fill="none" stroke="#9d8cff" stroke-width="2"/><path d="M11 12h10m-10 4h10m-10 4h7" stroke="#9d8cff" stroke-width="2"/></svg>Linux</div>
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M6 24 16 5l10 19Z" fill="none" stroke="#ffb477" stroke-width="2"/><path d="M11 20h10" stroke="#ffb477" stroke-width="2"/></svg>Python</div>
-<div class="brand"><svg viewBox="0 0 32 32"><path d="M5 24V8h5v16zm8 0V13h5v11zm8 0V5h5v19z" fill="#65f4db"/></svg>Grafana</div>
-</div></section>
-<section id="experience" class="reveal"><div class="section-head"><div><div class="eyebrow">05 / Career timeline</div><h2>Experience in action.</h2></div><p>Customer-facing engineering and technology operations across business-critical environments.</p></div><div class="timeline">
-<article class="job"><div class="job-date">MAR 2026 — PRESENT</div><div><h3>Senior Customer Engineer</h3><div class="company">Hakimo AI India Private Limited</div><p>Supporting AI-powered physical security operations and enterprise surveillance infrastructure.</p><ul><li>Manage and troubleshoot NVRs, RTSP streams, Linux-based appliances and remote connectivity.</li><li>Investigate camera availability, network reliability and monitoring-impacting incidents with customers.</li><li>Work with Grafana, Tailscale, FRP, TeamViewer and New Relic across distributed environments.</li><li>Build automation and reporting workflows to improve operational efficiency.</li></ul></div></article>
-<article class="job"><div class="job-date">PREVIOUS EXPERIENCE</div><div><h3>IT / Technology Operations</h3><div class="company">Lightfury Games</div><p>Earlier experience in IT operations and technical support. Exact title, dates and additional responsibilities can be added when confirmed.</p></div></article>
-</div></section>
-<section class="reveal"><div class="section-head"><div><div class="eyebrow">06 / Selected work</div><h2>Making operations smarter.</h2></div></div><div class="project-grid">
-<article class="project"><div class="no">01 / AUTOMATION</div><h3>Camera offline reporting</h3><p>Automated disconnected-camera data retrieval from Grafana MySQL, deduplication and Google Sheets reporting.</p><small>PYTHON · MYSQL · GRAFANA</small></article>
-<article class="project"><div class="no">02 / INFRASTRUCTURE</div><h3>Office network rollouts</h3><p>New-office infrastructure setup, firewall configuration, enterprise wireless, switches and endpoint onboarding.</p><small>FORTIGATE · SOPHOS · CISCO</small></article>
-<article class="project"><div class="no">03 / ENDPOINT SECURITY</div><h3>MDM & EDR operations</h3><p>Device enrollment, security configuration, endpoint visibility and threat response across managed environments.</p><small>MDM · CROWDSTRIKE · SENTINELONE</small></article>
-</div></section>
-<section id="contact" class="reveal"><div class="contact-panel"><div><div class="eyebrow">07 / Let's connect</div><h2>Let's secure what matters.</h2><p>Open to conversations around IT infrastructure, IT operations, network security and customer engineering.</p></div><a class="btn primary" href="https://www.linkedin.com/in/darshan-n1995" target="_blank" rel="noreferrer">CONNECT ON LINKEDIN ↗</a></div></section>
 </main>
-<footer><span>© <span id="year"></span> DARSHAN N · BUILT FOR RELIABILITY</span><span><a href="https://github.com/darshan-gowda1995">GITHUB ↗</a>　·　<a href="https://www.linkedin.com/in/darshan-n1995">LINKEDIN ↗</a></span></footer>
 </div>
+
+<div class="marquee"><div class="track" data-logos="fortinet,sophos,cisco,wifi,crowdstrike,sentinelone,mdm,python,grafana,mysql,linux,ubuntu,macos,windows,tailscale,newrelic,teamviewer,googlesheets,cctv"></div></div>
+
+<div class="wrap">
+<main>
+<!-- STATS -->
+<div class="stats reveal">
+  <div class="stat glass"><strong class="grad" data-count="7" data-suffix="+">0</strong><span>Years across IT infrastructure, ops & support</span></div>
+  <div class="stat glass"><strong class="grad" data-count="3">0</strong><span>EDR platforms — CrowdStrike, SentinelOne, Sophos</span></div>
+  <div class="stat glass"><strong class="grad" data-count="3">0</strong><span>Network ecosystems — FortiGate, Sophos, Cisco</span></div>
+  <div class="stat glass"><strong class="grad" data-count="24" data-suffix="/7">0</strong><span>Uptime mindset for distributed security systems</span></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="head reveal"><div><div class="kicker">01 · about me</div><h2>Technology, <span class="grad">end to end.</span></h2></div><p>Hands-on IT ownership across the workplace, the network edge, endpoints and business-critical systems.</p></div>
+  <div class="about">
+    <div class="profile-card glass reveal">
+      <div class="ph"><img src="assets/darshan-formal.webp" alt="Darshan N in formal attire" width="255" height="488"></div>
+      <h3>Darshan N</h3>
+      <div class="role">Ex LightFury Games · TEKsystems (Starbucks) · Mensa Brands · WROGN</div>
+      <div class="kv">
+        <div><span>role</span><span>Sr. Customer Engineer</span></div>
+        <div><span>company</span><span>Hakimo</span></div>
+        <div><span>experience</span><span>7+ years in IT</span></div>
+        <div><span>certified</span><span>ITIL 4 · CompTIA A+</span></div>
+        <div><span>education</span><span>MCA, Computer Science</span></div>
+        <div><span>based in</span><span>Bengaluru, India 🇮🇳</span></div>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 10h.01M15 10h.01"/></svg></div><h3>Office Infrastructure</h3><p>New office IT setup, infrastructure planning, internet & LAN rollout, device provisioning, vendor coordination and day-to-day IT operations.</p></article>
+      <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Network & Firewall</h3><p>Firewall configuration, enterprise access points, switching, routing, segmentation, VPN / remote connectivity and troubleshooting.</p></article>
+      <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>MDM & Endpoint</h3><p>Device enrollment, configuration profiles, security policies, app deployment and compliance across macOS, Windows and mobile.</p></article>
+      <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M11 8v3l2 2"/></svg></div><h3>EDR & Cybersecurity</h3><p>Endpoint visibility, threat detection, investigation and response with CrowdStrike, SentinelOne and Sophos.</p></article>
+      <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h12l4 3v4l-4 3H3z"/><circle cx="9" cy="12" r="2"/><path d="M19 10l2-1v6l-2-1"/></svg></div><h3>Physical Security Systems</h3><p>NVRs, IP cameras, RTSP streams, Linux appliances and distributed surveillance deployments.</p></article>
+      <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Automation & Monitoring</h3><p>Python workflows, Grafana dashboards, SQL analysis and reporting automation for reliability-focused operations.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- NETWORK TOPOLOGY -->
+<section id="network">
+  <div class="head reveal"><div><div class="kicker">02 · how I build an office</div><h2>A network, <span class="grad">live.</span></h2></div><p>Every office I set up follows the same blueprint. Click any node to see what I handle at that layer.</p></div>
+  <div class="topo glass reveal">
+    <div class="svgwrap"><svg viewBox="0 0 900 430" role="img" aria-label="Animated office network topology diagram">
+      <defs>
+        <linearGradient id="flowGrad" x1="0" x2="1"><stop offset="0" stop-color="#5ef2c6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+      </defs>
+      <g id="links"></g>
+      <g id="pkts"></g>
+      <g id="nodes"></g>
+    </svg></div>
+    <div class="info" id="info"></div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section id="stack">
+  <div class="head reveal"><div><div class="kicker">03 · tech stack</div><h2>Tools I <span class="grad">work with.</span></h2></div><p>A practical toolkit across network infrastructure, endpoint security, monitoring and automation.</p></div>
+  <div class="stack">
+    <div class="group glass reveal"><h4>Network & Firewall</h4><div class="tiles" data-tiles="fortinet,sophos,cisco,wifi"></div></div>
+    <div class="group glass reveal"><h4>Endpoint & EDR</h4><div class="tiles" data-tiles="crowdstrike,sentinelone,mdm,windows"></div></div>
+    <div class="group glass reveal"><h4>Monitoring & Data</h4><div class="tiles" data-tiles="grafana,newrelic,mysql,googlesheets"></div></div>
+    <div class="group glass reveal"><h4>Systems & Access</h4><div class="tiles" data-tiles="linux,macos,tailscale,teamviewer,python,cctv"></div></div>
+  </div>
+</section>
+</main>
+</div>
+
+<div class="marquee rev"><div class="track" data-words="IT Infrastructure,New Office Setup,Switching & Routing,Network Segmentation,Enterprise Access Points,Endpoint Management,Incident Response,Vendor Management,RTSP,NVR / IP Cameras,FRP,Remote Connectivity,Automation,Reporting"></div></div>
+
+<div class="wrap">
+<main>
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="head reveal"><div><div class="kicker">04 · career</div><h2>Experience <span class="grad">that ships.</span></h2></div><p>Customer-facing engineering, technology operations and infrastructure reliability.</p></div>
+  <div class="timeline"><div class="bar"></div>
+    <article class="job glass reveal">
+      <div class="date">MAR 2026 — PRESENT · UNITED STATES</div>
+      <h3>Senior Customer Engineer</h3>
+      <div class="co">Hakimo <i>AI-powered physical security</i></div>
+      <p>Specializing in AI-powered physical security operations — keeping large-scale security camera environments reliable while working closely with customers.</p>
+      <ul>
+        <li>Manage and troubleshoot enterprise surveillance infrastructure: NVRs, RTSP streams and Linux-based appliances.</li>
+        <li>Own remote connectivity (Tailscale / FRP) and cloud monitoring tools across distributed customer sites.</li>
+        <li>Support deployment, automation, incident response and system reliability for large camera fleets.</li>
+        <li>Work directly with customers to resolve technical issues and optimize monitoring performance.</li>
+      </ul>
+      <div class="pills" data-pills="cctv,linux,tailscale,grafana,newrelic,teamviewer,python"></div>
+    </article>
+    <article class="job glass reveal">
+      <div class="date">AUG 2024 — MAR 2026 · BENGALURU</div>
+      <h3>Senior System Engineer — IT</h3>
+      <div class="co">LightFury Games <i>Gaming startup</i></div>
+      <p>Led and managed IT infrastructure as the senior and sole System Engineer in a growing gaming startup.</p>
+      <ul>
+        <li>Planned and executed new office setups — network design, server deployment and IT resource planning.</li>
+        <li>Drove system scalability, security and performance optimization.</li>
+        <li>Supported development teams with tailored infrastructure solutions.</li>
+      </ul>
+      <div class="pills" data-pills="fortinet,sophos,cisco,wifi,mdm,crowdstrike,sentinelone"></div>
+    </article>
+    <article class="job glass reveal">
+      <div class="date">JUL 2023 — JUN 2024</div>
+      <h3>Senior Network Support Engineer</h3>
+      <div class="co">TEKsystems Global Services <i>Client: Starbucks, USA</i></div>
+      <ul>
+        <li>Handled escalated network and device tickets from L1 and L2 support teams.</li>
+        <li>Troubleshot retail POS systems, DOS machines, network drive-thru timers, drive-thru cameras and Cisco Meraki switches.</li>
+        <li>Raised tech-visit requests with US vendors for physical verification of devices.</li>
+      </ul>
+      <div class="pills" data-pills="cisco,cctv,windows"></div>
+    </article>
+    <article class="job glass reveal">
+      <div class="date">NOV 2021 — JUN 2023 · BENGALURU</div>
+      <h3>IT Lead</h3>
+      <div class="co">Mensa Brands <i>PAN-India IT</i></div>
+      <ul>
+        <li>Owned IT infrastructure with independent responsibility for PAN-India operations — hardware, software, messaging, databases and intranet.</li>
+        <li>Delivered LAN, WAN and video-conferencing implementations; ran all help desk operations.</li>
+        <li>Advised management on IT matters, owned network security and led a team of technical professionals.</li>
+      </ul>
+    </article>
+    <article class="job glass reveal">
+      <div class="date">MAR 2020 — OCT 2021 · BENGALURU</div>
+      <h3>System Engineer</h3>
+      <div class="co">Universal Sportsbiz (WROGN)</div>
+    </article>
+    <article class="job glass reveal">
+      <div class="date">OCT 2019 — MAR 2020</div>
+      <h3>Technical Support Engineer</h3>
+      <div class="co">Nightingales — The Home Health Specialist</div>
+    </article>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="work">
+  <div class="head reveal"><div><div class="kicker">05 · selected work</div><h2>Problems <span class="grad">worth solving.</span></h2></div>
+    <div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">all</button><button class="filter" data-filter="infra">infrastructure</button><button class="filter" data-filter="security">security</button><button class="filter" data-filter="automation">automation</button></div></div>
+  <div class="projects">
+    <article class="card project reveal" data-category="automation"><div class="top"><span class="num">01 / automation</span><span class="icons" data-icons="python,mysql,grafana,googlesheets"></span></div><h3>Camera Offline Reporting</h3><p>Python workflow that pulls disconnected-camera data from Grafana's MySQL datasource, deduplicates records and updates structured Google Sheets reports.</p><div class="foot">PYTHON · MYSQL · GRAFANA · SHEETS</div></article>
+    <article class="card project reveal" data-category="infra"><div class="top"><span class="num">02 / infrastructure</span><span class="icons" data-icons="fortinet,sophos,cisco,wifi"></span></div><h3>Office Network Rollouts</h3><p>New-office technology setup: firewall configuration, enterprise wireless access points, switching, connectivity and secure endpoint onboarding.</p><div class="foot">FORTIGATE · SOPHOS · CISCO · WI-FI</div></article>
+    <article class="card project reveal" data-category="security"><div class="top"><span class="num">03 / security</span><span class="icons" data-icons="mdm,crowdstrike,sentinelone,sophos"></span></div><h3>Managed Endpoint Security</h3><p>Device enrollment, configuration policies and endpoint security operations using MDM and EDR platforms.</p><div class="foot">MDM · CROWDSTRIKE · SENTINELONE · SOPHOS</div></article>
+    <article class="card project reveal" data-category="infra"><div class="top"><span class="num">04 / infrastructure</span><span class="icons" data-icons="linux,tailscale,newrelic"></span></div><h3>Distributed Infrastructure Monitoring</h3><p>Troubleshooting across remote appliances, connectivity tools and monitoring systems to investigate availability and reliability issues.</p><div class="foot">LINUX · TAILSCALE · FRP · NEW RELIC</div></article>
+    <article class="card project reveal" data-category="security"><div class="top"><span class="num">05 / security</span><span class="icons" data-icons="cctv,linux"></span></div><h3>Surveillance Systems Support</h3><p>Diagnosis of NVRs, IP cameras, RTSP streams and network incidents across distributed camera environments.</p><div class="foot">NVR · RTSP · NETWORKING · INCIDENT RESPONSE</div></article>
+    <article class="card project reveal" data-category="automation"><div class="top"><span class="num">06 / automation</span><span class="icons" data-icons="grafana,python"></span></div><h3>Operational Dashboards</h3><p>Grafana views and SQL queries that surface device health and availability trends, so issues are spotted before customers report them.</p><div class="foot">GRAFANA · SQL · ALERTING</div></article>
+  </div>
+</section>
+
+<!-- TERMINAL -->
+<section id="terminal">
+  <div class="head reveal"><div><div class="kicker">06 · interactive</div><h2>Ask my <span class="grad">terminal.</span></h2></div><p>Type a command (try <span class="mono" style="color:var(--mint)">help</span>) or tap one of the shortcuts below.</p></div>
+  <div class="term reveal">
+    <div class="term-bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>darshan@infra: ~</span></div>
+    <div class="term-body" id="termBody"><div id="termOut"></div><label class="term-in"><span><span class="p-user">darshan@infra</span>:<span class="p-path">~</span>$</span><input id="termIn" autocomplete="off" spellcheck="false" aria-label="Terminal input"></label></div>
+  </div>
+  <div class="quick reveal"><button data-cmd="whoami">whoami</button><button data-cmd="skills">skills</button><button data-cmd="experience">experience</button><button data-cmd="ping hakimo.ai">ping hakimo.ai</button><button data-cmd="firewall --status">firewall --status</button><button data-cmd="contact">contact</button><button data-cmd="clear">clear</button></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact glass reveal">
+    <div class="kicker">07 · let's connect</div>
+    <h2>Let's make IT<br><span class="grad">work better.</span></h2>
+    <p>Open to conversations around IT infrastructure, IT operations, network security and customer engineering.</p>
+    <div class="actions">
+      <a class="btn primary magnetic" href="https://www.linkedin.com/in/darshan-n1995" target="_blank" rel="noreferrer">Find me on LinkedIn ↗</a>
+      <a class="btn magnetic" href="https://github.com/darshan-gowda1995" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><span>© <span id="year"></span> Darshan N · built for reliability.</span><span>status: <span style="color:var(--mint)">● all systems operational</span></span></footer>
+</div>
+
 <script>
+const SI={"fortinet":["Fortinet","#EE3124","M0 9.785h6.788v4.454H0zm8.666-6.33h6.668v4.453H8.666zm0 12.637h6.668v4.454H8.666zm8.522-6.307H24v4.454h-6.812zM2.792 3.455C1.372 3.814.265 5.404 0 7.425v.506h6.788V3.454zM0 16.091v.554c.24 1.926 1.276 3.466 2.624 3.9h4.188v-4.454zm24-8.184v-.506c-.265-1.998-1.372-3.587-2.792-3.972h-4.02v4.454H24zM21.376 20.57c1.324-.458 2.36-1.974 2.624-3.9v-.554h-6.812v4.454Z"],"cisco":["Cisco","#1BA0D7","M16.331 18.171V17.06l-.022.01c-.25.121-.522.19-.801.203a1.186 1.186 0 01-.806-.237 1.038 1.038 0 01-.352-.498 1.21 1.21 0 01-.023-.667c.052-.225.178-.426.357-.569.16-.134.355-.218.562-.242a1.85 1.85 0 011.061.198l.024.013v-1.117l-.051-.014a2.862 2.862 0 00-1.011-.132 2.34 2.34 0 00-.903.206c-.287.132-.54.327-.739.571a2.221 2.221 0 00-.04 2.705c.295.378.709.645 1.175.756.491.12 1.006.102 1.487-.052l.082-.023M5.336 18.171V17.06l-.022.01c-.25.121-.522.19-.801.203a1.183 1.183 0 01-.806-.237 1.03 1.03 0 01-.351-.498 1.202 1.202 0 01-.024-.667c.052-.225.177-.426.357-.569.16-.134.355-.218.562-.242a1.85 1.85 0 011.061.198l.024.013v-1.117l-.051-.014a2.862 2.862 0 00-1.011-.132 2.344 2.344 0 00-.903.206 2.08 2.08 0 00-.74.571 2.224 2.224 0 00-.041 2.705 2.11 2.11 0 001.176.756c.491.12 1.005.102 1.487-.052l.083-.023M9.26 17.249l-.004.957.07.012c.22.041.441.069.664.085.195.019.391.022.587.012.187-.014.372-.049.551-.104.21-.06.405-.163.571-.305a1.16 1.16 0 00.333-.478 1.31 1.31 0 00-.007-.96 1.068 1.068 0 00-.298-.414 1.261 1.261 0 00-.438-.255l-.722-.268a.388.388 0 01-.197-.188.245.245 0 01.008-.219.382.382 0 01.154-.142.798.798 0 01.257-.074c.153-.022.308-.021.46.005.18.02.358.051.533.096l.038.008v-.883l-.069-.015a4.749 4.749 0 00-.543-.097 2.844 2.844 0 00-.714-.003c-.3.027-.585.143-.821.33-.16.126-.281.293-.351.484-.104.29-.105.608 0 .899.054.145.14.274.252.381.097.093.207.173.327.236.157.084.324.149.497.195.057.017.114.035.17.054l.085.031.024.01c.084.03.162.078.226.14.045.042.08.094.101.151a.325.325 0 01.001.161.339.339 0 01-.166.198.856.856 0 01-.275.086 2.032 2.032 0 01-.427.021 5.208 5.208 0 01-.557-.074 9.195 9.195 0 01-.287-.067l-.033-.006zm-2.475.995h1.05v-4.167h-1.05v4.167zm12.162-2.936a1.095 1.095 0 011.541.158 1.094 1.094 0 01-.157 1.541l-.017.014a1.096 1.096 0 01-1.367-1.713m-1.525.854a2.193 2.193 0 002.666 2.107 2.139 2.139 0 00.701-3.937 2.207 2.207 0 00-3.367 1.83M22.961 10.728a.52.52 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155M20.117 10.728a.522.522 0 001.041 0V8.139a.521.521 0 00-1.04 0v2.589M17.231 11.771a.521.521 0 001.039 0V6.17a.52.52 0 00-1.039 0v5.601M14.393 10.728a.521.521 0 001.04 0V8.139a.52.52 0 00-1.039 0v2.589M11.494 10.728a.522.522 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155M8.624 10.728a.52.52 0 001.039 0V8.139a.52.52 0 00-1.039 0v2.589M5.737 11.771a.52.52 0 001.039 0V6.17a.52.52 0 00-1.039 0v5.601M2.876 10.728a.522.522 0 001.04 0V8.139a.52.52 0 00-1.039 0v2.589M0 10.728a.521.521 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155"],"python":["Python","#3776AB","M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"],"grafana":["Grafana","#F46800","M23.02 10.59a8.578 8.578 0 0 0-.862-3.034 8.911 8.911 0 0 0-1.789-2.445c.337-1.342-.413-2.505-.413-2.505-1.292-.08-2.113.4-2.416.62-.052-.02-.102-.044-.154-.064-.22-.089-.446-.172-.677-.247-.231-.073-.47-.14-.711-.197a9.867 9.867 0 0 0-.875-.161C14.557.753 12.94 0 12.94 0c-1.804 1.145-2.147 2.744-2.147 2.744l-.018.093c-.098.029-.2.057-.298.088-.138.042-.275.094-.413.143-.138.055-.275.107-.41.166a8.869 8.869 0 0 0-1.557.87l-.063-.029c-2.497-.955-4.716.195-4.716.195-.203 2.658.996 4.33 1.235 4.636a11.608 11.608 0 0 0-.607 2.635C1.636 12.677.953 15.014.953 15.014c1.926 2.214 4.171 2.351 4.171 2.351.003-.002.006-.002.006-.005.285.509.615.994.986 1.446.156.19.32.371.488.548-.704 2.009.099 3.68.099 3.68 2.144.08 3.553-.937 3.849-1.173a9.784 9.784 0 0 0 3.164.501h.08l.055-.003.107-.002.103-.005.003.002c1.01 1.44 2.788 1.646 2.788 1.646 1.264-1.332 1.337-2.653 1.337-2.94v-.058c0-.02-.003-.039-.003-.06.265-.187.52-.387.758-.6a7.875 7.875 0 0 0 1.415-1.7c1.43.083 2.437-.885 2.437-.885-.236-1.49-1.085-2.216-1.264-2.354l-.018-.013-.016-.013a.217.217 0 0 1-.031-.02c.008-.092.016-.18.02-.27.011-.162.016-.323.016-.48v-.253l-.005-.098-.008-.135a1.891 1.891 0 0 0-.01-.13c-.003-.042-.008-.083-.013-.125l-.016-.124-.018-.122a6.215 6.215 0 0 0-2.032-3.73 6.015 6.015 0 0 0-3.222-1.46 6.292 6.292 0 0 0-.85-.048l-.107.002h-.063l-.044.003-.104.008a4.777 4.777 0 0 0-3.335 1.695c-.332.4-.592.84-.768 1.297a4.594 4.594 0 0 0-.312 1.817l.003.091c.005.055.007.11.013.164a3.615 3.615 0 0 0 .698 1.82 3.53 3.53 0 0 0 1.827 1.282c.33.098.66.14.971.137.039 0 .078 0 .114-.002l.063-.003c.02 0 .041-.003.062-.003.034-.002.065-.007.099-.01.007 0 .018-.003.028-.003l.031-.005.06-.008a1.18 1.18 0 0 0 .112-.02c.036-.008.072-.013.109-.024a2.634 2.634 0 0 0 .914-.415c.028-.02.056-.041.085-.065a.248.248 0 0 0 .039-.35.244.244 0 0 0-.309-.06l-.078.042c-.09.044-.184.083-.283.116a2.476 2.476 0 0 1-.475.096c-.028.003-.054.006-.083.006l-.083.002c-.026 0-.054 0-.08-.002l-.102-.006h-.012l-.024.006c-.016-.003-.031-.003-.044-.006-.031-.002-.06-.007-.091-.01a2.59 2.59 0 0 1-.724-.213 2.557 2.557 0 0 1-.667-.438 2.52 2.52 0 0 1-.805-1.475 2.306 2.306 0 0 1-.029-.444l.006-.122v-.023l.002-.031c.003-.021.003-.04.005-.06a3.163 3.163 0 0 1 1.352-2.29 3.12 3.12 0 0 1 .937-.43 2.946 2.946 0 0 1 .776-.101h.06l.07.002.045.003h.026l.07.005a4.041 4.041 0 0 1 1.635.49 3.94 3.94 0 0 1 1.602 1.662 3.77 3.77 0 0 1 .397 1.414l.005.076.003.075c.002.026.002.05.002.075 0 .024.003.052 0 .07v.065l-.002.073-.008.174a6.195 6.195 0 0 1-.08.639 5.1 5.1 0 0 1-.267.927 5.31 5.31 0 0 1-.624 1.13 5.052 5.052 0 0 1-3.237 2.014 4.82 4.82 0 0 1-.649.066l-.039.003h-.287a6.607 6.607 0 0 1-1.716-.265 6.776 6.776 0 0 1-3.4-2.274 6.75 6.75 0 0 1-.746-1.15 6.616 6.616 0 0 1-.714-2.596l-.005-.083-.002-.02v-.056l-.003-.073v-.096l-.003-.104v-.07l.003-.163c.008-.22.026-.45.054-.678a8.707 8.707 0 0 1 .28-1.355c.128-.444.286-.872.473-1.277a7.04 7.04 0 0 1 1.456-2.1 5.925 5.925 0 0 1 .953-.763c.169-.111.343-.213.524-.306.089-.05.182-.091.273-.135.047-.02.093-.042.138-.062a7.177 7.177 0 0 1 .714-.267l.145-.045c.049-.015.098-.026.148-.041.098-.029.197-.052.296-.076.049-.013.1-.02.15-.033l.15-.032.151-.028.076-.013.075-.01.153-.024c.057-.01.114-.013.171-.023l.169-.021c.036-.003.073-.008.106-.01l.073-.008.036-.003.042-.002c.057-.003.114-.008.171-.01l.086-.006h.023l.037-.003.145-.007a7.999 7.999 0 0 1 1.708.125 7.917 7.917 0 0 1 2.048.68 8.253 8.253 0 0 1 1.672 1.09l.09.077.089.078c.06.052.114.107.171.159.057.052.112.106.166.16.052.055.107.107.159.164a8.671 8.671 0 0 1 1.41 1.978c.012.026.028.052.04.078l.04.078.075.156c.023.051.05.1.07.153l.065.15a8.848 8.848 0 0 1 .45 1.34.19.19 0 0 0 .201.142.186.186 0 0 0 .172-.184c.01-.246.002-.532-.024-.856z"],"mysql":["MySQL","#4479A1","M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z"],"linux":["Linux","#FCC624","M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"],"tailscale":["Tailscale","#FFFFFF","M24 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm-9 9a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm0-9a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm6-6a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0-.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM3 24a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0-.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm18 .5a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0-.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM6 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm9-9a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm-3 2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM6 3a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM3 5.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"],"newrelic":["New Relic","#1CE783","M8.0015 14.3091v7.384L12.0008 24V12.0008L1.6078 5.9996v4.6167ZM12.0008 0 2.8232 5.2976 6.8209 7.606l5.1799-2.9893 6.3936 3.6913v7.384l-5.1783 2.9908v4.6167l9.176-5.2991V5.9996Z"],"macos":["macOS","#FFFFFF","M0 14.727h.941v-2.453c0-.484.318-.835.771-.835.439 0 .71.276.71.722v2.566h.915V12.25c0-.48.31-.812.764-.812.46 0 .718.28.718.77v2.518h.94v-2.748c0-.801-.517-1.334-1.307-1.334-.578 0-1.054.31-1.247.805h-.023c-.147-.514-.552-.805-1.118-.805-.545 0-.968.306-1.142.771H.903v-.695H0v4.006zm7.82-.646c-.408 0-.68-.208-.68-.537 0-.318.26-.522.714-.552l.926-.057v.307c0 .483-.427.839-.96.839zm-.284.71c.514 0 1.017-.268 1.248-.703h.018v.639h.908v-2.76c0-.804-.647-1.33-1.64-1.33-1.021 0-1.66.537-1.701 1.285h.873c.06-.332.344-.548.79-.548.464 0 .748.242.748.662v.287l-1.058.06c-.976.061-1.524.488-1.524 1.199 0 .721.564 1.209 1.338 1.209zm6.305-2.642c-.065-.843-.719-1.512-1.777-1.512-1.164 0-1.92.805-1.92 2.087 0 1.3.756 2.082 1.928 2.082 1.005 0 1.697-.59 1.772-1.485h-.888c-.087.453-.397.725-.873.725-.597 0-.982-.483-.982-1.322 0-.824.381-1.323.975-1.323.502 0 .8.321.876.748h.889zm2.906-2.967c-1.591 0-2.589 1.085-2.589 2.82 0 1.735.998 2.816 2.59 2.816 1.586 0 2.584-1.081 2.584-2.816 0-1.735-.997-2.82-2.585-2.82zm0 .832c.971 0 1.591.77 1.591 1.988 0 1.213-.62 1.984-1.59 1.984-.976 0-1.592-.77-1.592-1.984 0-1.217.616-1.988 1.591-1.988zm2.982 3.178c.042 1.006.866 1.626 2.12 1.626 1.32 0 2.151-.65 2.151-1.686 0-.813-.469-1.27-1.576-1.523l-.627-.144c-.67-.158-.945-.37-.945-.733 0-.453.415-.756 1.032-.756.623 0 1.05.306 1.096.817h.93c-.023-.96-.817-1.61-2.019-1.61-1.187 0-2.03.653-2.03 1.62 0 .78.477 1.263 1.482 1.494l.707.166c.688.163.967.39.967.782 0 .454-.457.779-1.115.779-.665 0-1.167-.329-1.228-.832h-.945z"],"googlesheets":["Google Sheets","#34A853","M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6l-6-6zm1.363 10.636h-3.41v1.91h3.41v-1.91zm0 3.273h-3.41v1.91h3.41v-1.91zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5h6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"],"teamviewer":["TeamViewer","#0E8EE9","m20.17 11.998-6.225-3.401.685 2.144H9.37l.684-2.145L3.829 12l6.225 3.404-.683-2.147h5.26l-.686 2.147zM20.448 0H3.553A3.553 3.553 0 0 0 .001 3.552v16.895A3.553 3.553 0 0 0 3.553 24h16.895A3.553 3.553 0 0 0 24 20.447V3.552A3.553 3.553 0 0 0 20.448 0zM12 21.646c-5.328 0-9.648-4.32-9.648-9.648 0-5.329 4.32-9.646 9.648-9.646S21.65 6.672 21.65 12s-4.32 9.648-9.649 9.648z"],"ubuntu":["Ubuntu","#E95420","M17.61.455a3.41 3.41 0 0 0-3.41 3.41 3.41 3.41 0 0 0 3.41 3.41 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41zM12.92.8C8.923.777 5.137 2.941 3.148 6.451a4.5 4.5 0 0 1 .26-.007 4.92 4.92 0 0 1 2.585.737A8.316 8.316 0 0 1 12.688 3.6 4.944 4.944 0 0 1 13.723.834 11.008 11.008 0 0 0 12.92.8zm9.226 4.994a4.915 4.915 0 0 1-1.918 2.246 8.36 8.36 0 0 1-.273 8.303 4.89 4.89 0 0 1 1.632 2.54 11.156 11.156 0 0 0 .559-13.089zM3.41 7.932A3.41 3.41 0 0 0 0 11.342a3.41 3.41 0 0 0 3.41 3.409 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41zm2.027 7.866a4.908 4.908 0 0 1-2.915.358 11.1 11.1 0 0 0 7.991 6.698 11.234 11.234 0 0 0 2.422.249 4.879 4.879 0 0 1-.999-2.85 8.484 8.484 0 0 1-.836-.136 8.304 8.304 0 0 1-5.663-4.32zm11.405.928a3.41 3.41 0 0 0-3.41 3.41 3.41 3.41 0 0 0 3.41 3.41 3.41 3.41 0 0 0 3.41-3.41 3.41 3.41 0 0 0-3.41-3.41z"]};
+// generic / monogram marks for brands without a public icon set entry
+const mono=(txt,bg,fg='#fff')=>`<svg viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="${bg}"/><text x="12" y="12.5" text-anchor="middle" dominant-baseline="middle" font-family="Space Grotesk,Arial,sans-serif" font-weight="700" font-size="${txt.length>2?8:txt.length>1?10:13}" fill="${fg}">${txt}</text></svg>`;
+const line=(d,c)=>`<svg viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const EXTRA={
+  sophos:['Sophos','#2F6BFF',mono('S','#2F6BFF')],
+  crowdstrike:['CrowdStrike','#FC0000',mono('CS','#E01F26')],
+  sentinelone:['SentinelOne','#8B5CF6',mono('S1','#6B2BD9')],
+  windows:['Windows','#3FA9F5','<svg viewBox="0 0 24 24" fill="#3FA9F5"><path d="M2 4.2 10 3v8.4H2zM11 2.9 22 1.3v10.1H11zM2 12.4h8v8.5L2 19.8zM11 12.4h11v10.2l-11-1.5z"/></svg>'],
+  mdm:['MDM','#5EF2C6',line('<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/><path d="m9.5 10 2 2 3.5-3.5"/>','#5EF2C6')],
+  wifi:['Enterprise Wi-Fi','#38BDF8',line('<path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5 12.6a10 10 0 0 1 14 0"/><path d="M8.5 16.3a5 5 0 0 1 7 0"/><circle cx="12" cy="19.8" r=".6" fill="#38BDF8"/>','#38BDF8')],
+  cctv:['NVR / RTSP','#FBBF24',line('<path d="M3 6.5 17 4l1.5 6-14 2.5z"/><path d="M18 7.5l3-.5M7 12l1.2 5H4m4.2 0V20"/>','#FBBF24')]
+};
+const ICON=k=>{if(EXTRA[k])return{t:EXTRA[k][0],c:EXTRA[k][1],svg:EXTRA[k][2]};const s=SI[k];return{t:s[0],c:s[1],svg:`<svg viewBox="0 0 24 24" fill="${s[1]}" role="img" aria-label="${s[0]}"><path d="${s[2]}"/></svg>`}};
+
+// marquee + tiles + pills + project icons
+document.querySelectorAll('[data-logos]').forEach(t=>{const h=t.dataset.logos.split(',').map(k=>{const i=ICON(k);return`<span class="logo-pill" style="--c:${i.c}">${i.svg}${i.t}</span>`}).join('');t.innerHTML=h+h});
+document.querySelectorAll('[data-words]').forEach(t=>{const h=t.dataset.words.split(',').map(w=>`<span class="logo-pill" style="--c:#5ef2c6;font-family:var(--mono);font-size:13px"><span style="color:var(--mint)">✦</span>${w}</span>`).join('');t.innerHTML=h+h});
+document.querySelectorAll('[data-tiles]').forEach(t=>t.innerHTML=t.dataset.tiles.split(',').map(k=>{const i=ICON(k);return`<div class="tile" style="--c:${i.c}">${i.svg}<span>${i.t}</span></div>`}).join(''));
+document.querySelectorAll('[data-pills]').forEach(t=>t.innerHTML=t.dataset.pills.split(',').map(k=>{const i=ICON(k);return`<span>${i.svg}${i.t}</span>`}).join(''));
+document.querySelectorAll('[data-icons]').forEach(t=>t.innerHTML=t.dataset.icons.split(',').map(k=>ICON(k).svg).join(''));
+// orbiting logos
+document.querySelectorAll('[data-orbit]').forEach(o=>{const ks=o.dataset.orbit.split(',');o.innerHTML=ks.map((k,i)=>{const a=i/ks.length*Math.PI*2-Math.PI/2,x=50+50*Math.cos(a),y=50+50*Math.sin(a);const ic=ICON(k);return`<div class="planet" style="left:${x}%;top:${y}%" title="${ic.t}"><div class="up">${ic.svg}</div></div>`}).join('')});
+
+// typing effect
+const roles=['IT Infrastructure Engineer','Network & Firewall Specialist','MDM + EDR Operator','Senior Customer Engineer','Automation Builder 🐍'];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function type(){const el=document.getElementById('typed');if(reduce){el.textContent=roles[0];return}let r=0,c=0,del=false;(function tick(){const w=roles[r];el.textContent=w.slice(0,c);if(!del&&c===w.length){del=true;return setTimeout(tick,1600)}if(del&&c===0){del=false;r=(r+1)%roles.length}c+=del?-1:1;setTimeout(tick,del?35:70)})()})();
+
+// network particle background
+(function(){const cv=document.getElementById('net'),x=cv.getContext('2d');let W,H,P=[],m={x:-999,y:-999};
+function size(){W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio;const n=Math.min(90,Math.floor(innerWidth*innerHeight/16000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35*devicePixelRatio,vy:(Math.random()-.5)*.35*devicePixelRatio}))}
+size();addEventListener('resize',size);addEventListener('mousemove',e=>{m.x=e.clientX*devicePixelRatio;m.y=e.clientY*devicePixelRatio});
+const D=140*devicePixelRatio;
+function draw(){x.clearRect(0,0,W,H);for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;const dx=m.x-p.x,dy=m.y-p.y,d=Math.hypot(dx,dy);if(d<D*1.4){p.x-=dx/d*.6;p.y-=dy/d*.6}}
+for(let i=0;i<P.length;i++){for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<D){x.strokeStyle=`rgba(94,242,198,${(1-d/D)*.18})`;x.lineWidth=devicePixelRatio;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
+x.fillStyle='rgba(140,200,255,.55)';x.beginPath();x.arc(P[i].x,P[i].y,1.4*devicePixelRatio,0,7);x.fill()}
+if(!reduce)requestAnimationFrame(draw)}draw()})();
+
+// cursor glow + scroll progress + nav active + timeline bar
+const glow=document.querySelector('.cursor-glow');addEventListener('mousemove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
+const prog=document.querySelector('.progress'),links=[...document.querySelectorAll('.nav a')],secs=[...document.querySelectorAll('section[id]')],tl=document.querySelector('.timeline'),bar=document.querySelector('.timeline .bar');
+function onScroll(){const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-200)cur=s.id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur&&!a.classList.contains('cta')));
+const r=tl.getBoundingClientRect();bar.style.height=Math.max(0,Math.min(r.height-16,innerHeight*.6-r.top))+'px'}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);e.target.querySelectorAll('[data-count]').forEach(n=>{const end=+n.dataset.count,suf=n.dataset.suffix||'';let s=null;const step=t=>{s??=t;const p=Math.min(1,(t-s)/1400);n.textContent=Math.round(end*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+
+// card tilt + spotlight
+document.querySelectorAll('.card').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%');if(!reduce)c.style.transform=`perspective(800px) rotateX(${(.5-py)*7}deg) rotateY(${(px-.5)*7}deg) translateY(-4px)`});c.addEventListener('mouseleave',()=>c.style.transform='')});
+// magnetic buttons
+document.querySelectorAll('.magnetic').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.3}px)`});b.addEventListener('mouseleave',()=>b.style.transform='')});
+
+// project filter
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));const f=b.dataset.filter;document.querySelectorAll('.project').forEach(p=>{p.hidden=f!=='all'&&p.dataset.category!==f;if(!p.hidden){p.classList.remove('in');requestAnimationFrame(()=>p.classList.add('in'))}})}));
+
+// topology diagram
+(function(){const NS='http://www.w3.org/2000/svg';
+const N={
+ net:{x:70,y:215,t:'Internet',s:'ISP · dual WAN',icon:'🌐',tag:'EDGE',d:'Dual ISP links with failover, static IPs and SLA follow-ups with providers.',m:['Dual WAN','Failover','ISP vendors']},
+ fw:{x:240,y:215,t:'Firewall',s:'FortiGate · Sophos',icon:'🛡️',tag:'PERIMETER',d:'Firewall policies, NAT, VPN, web filtering and segmentation between user, guest, server and camera networks.',m:['FortiGate','Sophos XG','VPN','IPS / Web filter']},
+ sw:{x:430,y:215,t:'Core Switch',s:'Cisco · VLANs',icon:'🔀',tag:'CORE',d:'Switching and routing with VLAN segmentation, PoE for access points and cameras, and clean cabling / rack layout.',m:['Cisco','VLANs','PoE','Routing']},
+ ap:{x:650,y:60,t:'Wi-Fi APs',s:'Enterprise wireless',icon:'📶',tag:'ACCESS',d:'Enterprise access points with site surveys, SSID per segment, roaming and guest isolation.',m:['Site survey','Multi-SSID','Guest isolation']},
+ ep:{x:650,y:165,t:'Endpoints',s:'MDM + EDR',icon:'💻',tag:'ENDPOINT',d:'Zero-touch enrollment through MDM with compliance policies, and EDR for detection and response on every laptop.',m:['MDM','CrowdStrike','SentinelOne','Sophos']},
+ nvr:{x:650,y:270,t:'NVR + Cameras',s:'RTSP · Linux',icon:'📹',tag:'PHYSICAL SECURITY',d:'NVRs, IP cameras and RTSP streams feeding AI-powered physical security, with remote access via Tailscale / FRP.',m:['NVR','RTSP','Tailscale','FRP']},
+ mon:{x:650,y:375,t:'Monitoring',s:'Grafana · New Relic',icon:'📊',tag:'OBSERVABILITY',d:'Dashboards, alerts and Python automation that turn device health into reports before anyone has to ask.',m:['Grafana','New Relic','MySQL','Python']}
+};
+const E=[['net','fw'],['fw','sw'],['sw','ap'],['sw','ep'],['sw','nvr'],['sw','mon']];
+const g=id=>document.getElementById(id),el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const colors=['#5ef2c6','#38bdf8','#a78bfa','#f472b6','#fbbf24'];
+E.forEach(([a,b],i)=>{const A=N[a],B=N[b],mx=(A.x+B.x)/2;const d=`M${A.x+70} ${A.y} C ${mx+40} ${A.y}, ${mx-10} ${B.y}, ${B.x-75} ${B.y}`;g('links').append(el('path',{d,class:'link'}),el('path',{d,class:'flow',id:'e'+i}));
+ if(!reduce)for(let k=0;k<2;k++){const c=el('circle',{r:4,fill:colors[(i+k)%5],class:'pkt',style:'color:'+colors[(i+k)%5]});const am=el('animateMotion',{dur:(2.2+i*.25)+'s',repeatCount:'indefinite',begin:(k*1.2+i*.3)+'s',keyPoints:k?'1;0':'0;1',keyTimes:'0;1',calcMode:'linear'});am.append(el('mpath',{href:'#e'+i}));c.append(am);g('pkts').append(c)}});
+const info=g('info');
+function show(k){const n=N[k];document.querySelectorAll('.node').forEach(x=>x.classList.toggle('on',x.dataset.k===k));info.innerHTML=`<div class="tagline">${n.tag}</div><h3>${n.icon} ${n.t}</h3><p>${n.d}</p><div class="mini">${n.m.map(x=>`<span>${x}</span>`).join('')}</div><div class="hint">↖ click another node</div>`}
+for(const k in N){const n=N[k],gg=el('g',{class:'node',tabindex:0,'data-k':k,role:'button','aria-label':n.t});gg.append(el('rect',{x:n.x-72,y:n.y-30,width:144,height:60,rx:14}));const t1=el('text',{x:n.x-56,y:n.y-3});t1.textContent=n.icon+'  '+n.t;const t2=el('text',{x:n.x-56,y:n.y+16,class:'sub'});t2.textContent=n.s;gg.append(t1,t2);gg.addEventListener('click',()=>{show(k);auto=false});gg.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(k);auto=false}});g('nodes').append(gg)}
+const order=Object.keys(N);let idx=1,auto=true;show('fw');setInterval(()=>{if(!auto)return;idx=(idx+1)%order.length;show(order[idx])},4200)})();
+
+// terminal
+(function(){const out=document.getElementById('termOut'),inp=document.getElementById('termIn'),body=document.getElementById('termBody');const hist=[];let hi=0;
+const P='<span class="p-user">darshan@infra</span>:<span class="p-path">~</span>$ ';
+const C={
+ help:()=>`<span class="ok">Available commands</span>
+  <span class="vio">whoami</span>         who is Darshan?
+  <span class="vio">skills</span>         core skills by area
+  <span class="vio">experience</span>     career timeline
+  <span class="vio">projects</span>       selected work
+  <span class="vio">certs</span>          certifications
+  <span class="vio">stack</span>          tools & platforms
+  <span class="vio">ping</span> &lt;host&gt;    check connectivity
+  <span class="vio">firewall --status</span>
+  <span class="vio">contact</span>        how to reach me
+  <span class="vio">linkedin</span>       open LinkedIn
+  <span class="vio">clear</span>          clear the screen`,
+ whoami:()=>`<span class="ok">Darshan N</span> — Senior Customer Engineer @ Hakimo
+7+ years in IT: office infrastructure, network security, MDM, EDR,
+physical security systems and automation. I build things that stay up.`,
+ skills:()=>`<span class="warn">network</span>     FortiGate · Sophos · Cisco · Wi-Fi · VLANs · VPN
+<span class="warn">endpoint</span>    MDM · CrowdStrike · SentinelOne · Sophos EDR
+<span class="warn">systems</span>     Linux · macOS · Windows · NVR · RTSP · IP cameras
+<span class="warn">remote</span>      Tailscale · FRP · TeamViewer
+<span class="warn">automation</span>  Python · MySQL · Grafana · New Relic · Google Sheets`,
+ experience:()=>`<span class="ok">2026 → now </span>  Senior Customer Engineer · Hakimo
+<span class="dim">              AI physical security · NVR/RTSP · Tailscale/FRP · incident response</span>
+<span class="ok">2024 → 2026</span>  Senior System Engineer – IT · LightFury Games
+<span class="dim">              sole sysadmin · new office setups · network design · servers</span>
+<span class="ok">2023 → 2024</span>  Senior Network Support Engineer · TEKsystems (Starbucks, USA)
+<span class="ok">2021 → 2023</span>  IT Lead · Mensa Brands (PAN-India)
+<span class="ok">2020 → 2021</span>  System Engineer · Universal Sportsbiz (WROGN)
+<span class="ok">2019 → 2020</span>  Technical Support Engineer · Nightingales`,
+ certs:()=>`ITIL 4 · CompTIA A+ · MCA (Computer Science, KSOU)`,
+ projects:()=>`01 Camera Offline Reporting      <span class="dim">python · mysql · grafana · sheets</span>
+02 Office Network Rollouts       <span class="dim">fortigate · sophos · cisco · wi-fi</span>
+03 Managed Endpoint Security     <span class="dim">mdm · crowdstrike · sentinelone</span>
+04 Distributed Monitoring        <span class="dim">linux · tailscale · frp · new relic</span>
+05 Surveillance Systems Support  <span class="dim">nvr · rtsp · incident response</span>`,
+ stack:()=>Object.keys(SI).concat(Object.keys(EXTRA)).map(k=>ICON(k).t).join(' · '),
+ 'firewall --status':()=>`<span class="ok">●</span> policy engine      <span class="ok">active</span>
+<span class="ok">●</span> IPS signatures     <span class="ok">up to date</span>
+<span class="ok">●</span> site-to-site VPN   <span class="ok">tunnels up</span>
+<span class="ok">●</span> guest VLAN         <span class="ok">isolated</span>
+<span class="dim">all checks passed — nothing gets in uninvited.</span>`,
+ contact:()=>`LinkedIn  <a class="p-path" href="https://www.linkedin.com/in/darshan-n1995" target="_blank" rel="noreferrer">linkedin.com/in/darshan-n1995</a>
+GitHub    <a class="p-path" href="https://github.com/darshan-gowda1995" target="_blank" rel="noreferrer">github.com/darshan-gowda1995</a>`,
+ linkedin:()=>{open('https://www.linkedin.com/in/darshan-n1995','_blank','noopener');return'opening LinkedIn…'},
+ sudo:()=>`<span class="warn">nice try.</span> this incident has been reported to EDR 😄`,
+ ls:()=>`about.md  experience.log  projects/  stack.json  contact.txt`,
+ date:()=>new Date().toString()
+};
+function print(h){const d=document.createElement('div');d.className='ln';d.innerHTML=h;out.append(d);body.scrollTop=body.scrollHeight}
+function run(raw){const cmd=raw.trim();print(P+cmd.replace(/</g,'&lt;'));if(!cmd)return;hist.push(cmd);hi=hist.length;
+ if(cmd==='clear'){out.innerHTML='';return}
+ const pm=cmd.match(/^ping\s+(\S+)/);if(pm){const h=pm[1].replace(/</g,'&lt;');let i=0;print(`PING ${h}: 56 data bytes`);const iv=setInterval(()=>{const ms=(8+Math.random()*14).toFixed(1);print(`64 bytes from ${h}: icmp_seq=${i} ttl=57 time=${ms} ms`);if(++i===4){clearInterval(iv);print(`<span class="ok">--- ${h} ping statistics --- 4 packets transmitted, 4 received, 0% packet loss</span>`)}},380);return}
+ const f=C[cmd]||C[cmd.split(' ')[0]];print(f?f():`<span class="warn">command not found:</span> ${cmd.replace(/</g,'&lt;')} — try <span class="vio">help</span>`)}
+print(`<span class="dim">Last login: ${new Date().toDateString()} on ttys001</span>`);print(`Welcome! Type <span class="vio">help</span> to see what I can do.`);
+inp.addEventListener('keydown',e=>{if(e.key==='Enter'){run(inp.value);inp.value=''}else if(e.key==='ArrowUp'){hi=Math.max(0,hi-1);inp.value=hist[hi]||'';e.preventDefault()}else if(e.key==='ArrowDown'){hi=Math.min(hist.length,hi+1);inp.value=hist[hi]||''}});
+body.addEventListener('click',e=>{if(e.target.tagName!=='A')inp.focus({preventScroll:true})});
+document.querySelectorAll('[data-cmd]').forEach(b=>b.addEventListener('click',()=>run(b.dataset.cmd)));
+// auto-demo once when visible
+const tio=new IntersectionObserver(es=>{if(es[0].isIntersecting){tio.disconnect();setTimeout(()=>run('whoami'),400)}},{threshold:.5});tio.observe(body)})();
+
 document.getElementById('year').textContent=new Date().getFullYear();
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
-</body></html>
+</body>
+</html>
