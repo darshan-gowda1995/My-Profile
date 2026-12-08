@@ -4,7 +4,7 @@
 
 An interactive dark portfolio focused on IT infrastructure, network security, MDM, EDR, customer engineering and automation.
 
-**Highlights:** animated network-particle background · portrait with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
+**Highlights:** animated network-particle background · radar-style security emblem with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
 
 ## Live website
 https://darshan-gowda1995.github.io/My-Profile/
@@ -27,7 +27,6 @@ https://darshan-gowda1995.github.io/My-Profile/
 
 ## Files
 - `index.html` — the whole site in one file (styles, scripts and brand icons inlined; no build step)
-- `assets/darshan-portrait.webp` — transparent headshot used in the hero
 - `assets/darshan-headshot.webp` — square headshot used in the About card
 - `assets/darshan-avatar.jpg` — square avatar (link previews, GitHub profile)
 - `github-profile/README.md` — animated GitHub profile README (copy into a repo named `darshan-gowda1995`)
