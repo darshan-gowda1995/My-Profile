@@ -2,7 +2,7 @@
 
 ### Senior Customer Engineer | IT Infrastructure | Enterprise Technology | Security Operations | Automation
 
-I work across enterprise IT operations, infrastructure reliability, network troubleshooting and customer engineering. My focus is keeping business-critical systems dependable through practical troubleshooting, clear ownership and automation.
+I work across enterprise IT operations, infrastructure deployment, network security, endpoint management and customer engineering. My experience includes setting up IT infrastructure for new offices, configuring firewalls and enterprise networks, managing devices through MDM and supporting endpoint protection and EDR solutions. I focus on dependable systems, practical troubleshooting, clear ownership and automation.
 
 **Current role:** Senior Customer Engineer at Hakimo AI India Private Limited  
 **Experience:** 6–8 years in IT  
@@ -18,13 +18,19 @@ Once GitHub Pages is enabled, the site can be shared as:
 
 ## Areas of focus
 
-- Enterprise IT infrastructure and IT operations
+- Enterprise IT infrastructure planning, deployment and IT operations
+- New-office IT setup, connectivity, structured cabling coordination and end-user technology rollouts
+- Firewall deployment and configuration: Fortinet FortiGate, Sophos and Cisco environments
+- Enterprise networking: wireless access points, switches, routing, VLANs and network troubleshooting
+- Mobile Device Management (MDM): device enrollment, configuration profiles, security policies, application deployment and compliance
+- Endpoint Detection and Response (EDR): CrowdStrike, SentinelOne and Sophos solutions
+- Endpoint lifecycle, security posture, vendor coordination and IT support
 - Network troubleshooting and remote connectivity
 - Physical security and surveillance systems
 - NVRs, IP cameras, RTSP streams and Linux-based appliances
 - Monitoring, incident response and service reliability
 - Python automation, Grafana, MySQL and Google Sheets
-- Endpoint management, MDM/EDR awareness and vendor coordination
+- MDM administration, endpoint management and EDR platforms including CrowdStrike, SentinelOne and Sophos
 
 ## Selected engineering work
 
@@ -37,10 +43,14 @@ Worked with Linux appliances, Tailscale, FRP, TeamViewer, New Relic and Grafana 
 ### Surveillance systems support
 Supported troubleshooting across NVRs, IP cameras and RTSP streams, coordinating with customers on network and device-side issues affecting monitoring.
 
+### Office infrastructure and endpoint security
+Experience setting up IT infrastructure for new offices, configuring firewalls and enterprise network devices, deploying wireless access points and switches, and supporting managed endpoints through MDM and EDR solutions.
+
 ## Technology
 
 **Operations:** Linux, macOS, Windows, IT support, endpoint operations  
-**Networking:** TCP/IP fundamentals, remote connectivity, Tailscale, FRP  
+**Networking:** Firewall configuration (Fortinet FortiGate, Sophos, Cisco), enterprise access points, switching, routing, network segmentation, remote connectivity, Tailscale, FRP  
+**Endpoint management & security:** MDM, device enrollment, configuration policies, endpoint compliance, CrowdStrike, SentinelOne, Sophos EDR  
 **Monitoring:** Grafana, New Relic  
 **Automation & data:** Python, pandas, MySQL, Google Sheets  
 **Physical security:** NVRs, IP cameras, RTSP
