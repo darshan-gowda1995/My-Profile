@@ -1,6 +1,10 @@
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:5ef2c6,50:38bdf8,100:a78bfa&height=160&section=header&text=Darshan%20N%20%E2%80%94%20Portfolio&fontSize=40&fontColor=05080f&fontAlignY=38" /></p>
+
 # Darshan N — Personal Portfolio
 
-A responsive dark portfolio focused on IT infrastructure, network security, MDM, EDR, customer engineering and automation.
+An interactive dark portfolio focused on IT infrastructure, network security, MDM, EDR, customer engineering and automation.
+
+**Highlights:** animated network-particle background · portrait with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
 
 ## Live website
 https://darshan-gowda1995.github.io/My-Profile/
@@ -21,7 +25,12 @@ https://darshan-gowda1995.github.io/My-Profile/
 - Python, Grafana, MySQL and Google Sheets automation
 
 ## Files
-- `index.html` — responsive portfolio website, interactions and styles
-- `assets/darshan-portrait.webp` — optimized transparent portrait used in the hero section
+- `index.html` — the whole site in one file (styles, scripts and brand icons inlined; no build step)
+- `assets/darshan-portrait.webp` — transparent headshot used in the hero
+- `assets/darshan-formal.webp` — formal photo used in the About card
+- `assets/darshan-avatar.jpg` — square avatar (link previews, GitHub profile)
+- `github-profile/README.md` — animated GitHub profile README (copy into a repo named `darshan-gowda1995`)
+
+Brand icons come from [Simple Icons](https://simpleicons.org) (CC0). Brands not in that set (Sophos, CrowdStrike, SentinelOne) use simple monogram badges.
 
 The site is published through GitHub Pages from the `main` branch.
