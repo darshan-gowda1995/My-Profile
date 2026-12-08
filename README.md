@@ -47,10 +47,9 @@ Supported troubleshooting across NVRs, IP cameras and RTSP streams, coordinating
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/)
+- [LinkedIn](https://www.linkedin.com/in/darshan-n1995)
 - [GitHub](https://github.com/darshan-gowda1995)
 
-> Replace the generic LinkedIn link above with your exact profile URL before sharing this README externally. Add a professional email or phone only if you want it public.
 
 ---
 
