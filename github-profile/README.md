@@ -36,6 +36,7 @@ focus:
   - MDM, endpoint compliance & EDR
   - NVRs, IP cameras, RTSP & Linux appliances
   - Python / SQL / Grafana automation
+  - AI-assisted engineering with ChatGPT, Codex, Claude & Claude Code
 motto:       "Built for uptime."
 ```
 
@@ -48,32 +49,46 @@ motto:       "Built for uptime."
 
 ### 🧰 Tech stack
 
+**🤖 AI & Automation**<br>
+<img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Codex-111111?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=claude&logoColor=D97757" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PowerShell-2671BE?style=for-the-badge&logoColor=white" />
+
 **Network & Firewall**<br>
 <img src="https://img.shields.io/badge/Fortinet-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+<img src="https://img.shields.io/badge/Palo_Alto-FA582D?style=for-the-badge&logo=paloaltonetworks&logoColor=white" />
 <img src="https://img.shields.io/badge/Sophos_Firewall-2F6BFF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/Aruba-FF8300?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Enterprise_Wi--Fi-38BDF8?style=for-the-badge&logo=wifi&logoColor=white" />
 
 **Endpoint & EDR**<br>
 <img src="https://img.shields.io/badge/CrowdStrike-E01F26?style=for-the-badge" />
 <img src="https://img.shields.io/badge/SentinelOne-6B2BD9?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Sophos_EDR-2F6BFF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge" />
 <img src="https://img.shields.io/badge/MDM-5EF2C6?style=for-the-badge&logoColor=05080f" />
+<img src="https://img.shields.io/badge/Active_Directory-1C6FD1?style=for-the-badge" />
 
 **Systems & Remote Access**<br>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" />
 <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
 <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" />
 <img src="https://img.shields.io/badge/TeamViewer-0E8EE9?style=for-the-badge&logo=teamviewer&logoColor=white" />
 <img src="https://img.shields.io/badge/NVR_%2F_RTSP-FBBF24?style=for-the-badge&logoColor=black" />
 
-**Monitoring & Automation**<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+**Monitoring & Data**<br>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/New_Relic-1CE783?style=for-the-badge&logo=newrelic&logoColor=black" />
 <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
 
 ### 💼 Career
 
