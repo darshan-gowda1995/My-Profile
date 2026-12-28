@@ -32,10 +32,11 @@ img{max-width:100%;display:block}
 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* background: rendered server aisle; the light end of the aisle sits behind the shield */
-.aisle{position:fixed;inset:0;z-index:-4;background:
-  linear-gradient(90deg,rgba(6,11,20,.9),rgba(6,11,20,.78) 38%,rgba(6,11,20,.1) 66%,rgba(6,11,20,.1)),
-  linear-gradient(0deg,rgba(6,11,20,.75),transparent 30%),url(assets/server-aisle-navy.webp) 73% center/cover var(--bg)}
-.aisle::after{content:"";position:absolute;inset:0;background:var(--bg);opacity:var(--dim,0)}
+.aisle{position:fixed;inset:0;z-index:-4;background:url(assets/server-aisle-navy.webp) 73% center/cover var(--bg)}
+.aisle::before,.aisle::after{content:"";position:absolute;inset:0}
+/* hero shading (behind the intro text) cross-fades into a light, even shade for the sections below; --p is 0 at the top, 1 after one screen */
+.aisle::before{opacity:calc(1 - var(--p,0));background:linear-gradient(90deg,rgba(6,11,20,.9),rgba(6,11,20,.78) 38%,rgba(6,11,20,.1) 66%,rgba(6,11,20,.1)),linear-gradient(0deg,rgba(6,11,20,.75),transparent 30%)}
+.aisle::after{opacity:var(--p,0);background:rgba(6,11,20,.5)}
 .cursor-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:-1;left:0;top:0;
   background:radial-gradient(circle,#a9c8ee14,transparent 65%);transform:translate(-50%,-50%);transition:opacity .3s}
 .progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--grad);z-index:100;box-shadow:0 0 12px #a9c8ee}
@@ -125,7 +126,10 @@ section{padding:100px 0;position:relative}
 .kicker{font:12px var(--mono);color:var(--mint);letter-spacing:.14em;text-transform:uppercase}
 .kicker::before{content:"// "}
 .head h2{font-size:clamp(32px,4.6vw,54px);letter-spacing:-.04em;line-height:1.05;margin:10px 0 0}
-.head p{max-width:400px;color:var(--muted);margin:0}
+.head p{max-width:400px;color:#cdd8e6;margin:0}
+/* soft shade so headings stay readable over the ceiling lights */
+.head{position:relative}
+.head::before{content:"";position:absolute;inset:-34px -50px;z-index:-1;border-radius:60px;background:#060b14c7;filter:blur(26px);pointer-events:none}
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
 .glass{border:1px solid #ffffff12;background:linear-gradient(160deg,#101b2bcc,#0a111ccc);border-radius:20px;backdrop-filter:blur(10px)}
@@ -147,7 +151,7 @@ section{padding:100px 0;position:relative}
 .kv div{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:10px;background:#ffffff06;border:1px solid #ffffff0d}
 .kv span:first-child{color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.card{position:relative;padding:22px;border-radius:18px;border:1px solid #ffffff12;background:#0c1422cc;overflow:hidden;transform-style:preserve-3d;transition:transform .2s ease,border-color .3s}
+.card{position:relative;padding:22px;border-radius:18px;border:1px solid #ffffff12;background:#0a1220e6;overflow:hidden;transform-style:preserve-3d;transition:transform .2s ease,border-color .3s}
 .card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),#7fb0ea1f,transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
 .card:hover{border-color:#7fb0ea4d}
 .card:hover::before{opacity:1}
@@ -271,6 +275,8 @@ footer a:hover{color:var(--mint)}
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .reveal{opacity:1;transform:none}
 }
+.filter:not(.active){background:#0a1220e6;color:#cdd8e6}
+footer{color:#b7c4d4;text-shadow:0 0 8px #060b14,0 0 14px #060b14}
 </style>
 </head>
 <body>
@@ -544,7 +550,7 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // cursor glow + scroll progress + nav active + timeline bar
 const glow=document.querySelector('.cursor-glow');addEventListener('mousemove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'});
 const prog=document.querySelector('.progress'),links=[...document.querySelectorAll('.nav a')],secs=[...document.querySelectorAll('section[id]')],tl=document.querySelector('.timeline'),bar=document.querySelector('.timeline .bar');
-function onScroll(){const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';document.documentElement.style.setProperty('--dim',Math.min(.86,scrollY/innerHeight));let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-200)cur=s.id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur&&!a.classList.contains('cta')));
+function onScroll(){const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';document.documentElement.style.setProperty('--p',Math.min(1,scrollY/innerHeight));let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-200)cur=s.id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur&&!a.classList.contains('cta')));
 const r=tl.getBoundingClientRect();bar.style.height=Math.max(0,Math.min(r.height-16,innerHeight*.6-r.top))+'px'}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 
