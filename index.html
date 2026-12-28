@@ -100,7 +100,7 @@ img{max-width:100%;display:block}
 .core .emblem span i{font-style:normal;color:var(--mint)}
 .orbiter{position:absolute;inset:0;z-index:3;animation:spin 36s linear infinite}
 .orbiter.o2{inset:13%;animation-duration:26s;animation-direction:reverse}
-.planet{position:absolute;width:52px;height:52px;margin:-26px;border-radius:15px;display:grid;place-items:center;background:#0a1322;border:1px solid #ffffff66;box-shadow:0 10px 30px #0008;backdrop-filter:blur(8px)}
+.planet{position:absolute;width:52px;height:52px;margin:-26px;border-radius:50%;display:grid;place-items:center;background:#0a1322;border:1px solid #ffffff66;box-shadow:0 10px 30px #0008;backdrop-filter:blur(8px)}
 .planet svg{width:26px;height:26px}
 .planet{animation:spin 36s linear infinite reverse}.planet .up{display:grid;place-items:center}
 .o2 .planet{animation-duration:26s;animation-direction:normal}
@@ -261,7 +261,7 @@ footer a:hover{color:var(--mint)}
   section{padding:70px 0}
   .cards,.projects,.stack{grid-template-columns:1fr}
   .stat strong{font-size:34px}
-  .planet{width:42px;height:42px;margin:-21px;border-radius:12px}.planet svg{width:20px;height:20px}
+  .planet{width:36px;height:36px;margin:-18px}.planet svg{width:18px;height:18px}
   .chip{font-size:10px;padding:7px 9px}.chips{gap:6px;top:calc(100% + 32px)}
   .timeline{padding-left:26px}.job::before{left:-23px}.timeline::before,.timeline .bar{left:5px}
   .term-body{height:320px;font-size:12.5px}
@@ -314,8 +314,8 @@ footer a:hover{color:var(--mint)}
       <div class="emblem"><svg viewBox="0 0 64 72" fill="none"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fb0ea"/><stop offset=".5" stop-color="#a9c8ee"/><stop offset="1" stop-color="#7fb0ea"/></linearGradient></defs><path d="M32 3 6 13v19c0 17 11 30 26 37 15-7 26-20 26-37V13z" stroke="url(#sg)" stroke-width="3" fill="#7fb0ea0f"/><path d="m21 36 8 8 15-16" stroke="url(#sg)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <b>DN</b><span>STATUS · <i>SECURE</i></span></div>
     </div>
-    <div class="orbiter o1" data-orbit="fortinet,cisco,crowdstrike,sentinelone,sophos"></div>
-    <div class="orbiter o2" data-orbit="python,grafana,linux,tailscale"></div>
+    <div class="orbiter o1" data-orbit="fortinet,macos,cisco,crowdstrike,windows,paloaltonetworks,sentinelone,intune,sophos,claude"></div>
+    <div class="orbiter o2" data-orbit="linux,python,openai,grafana,powershell,tailscale,wireshark"></div>
     <div class="chips"><div class="chip">🛡️ Network <b>Security</b></div>
     <div class="chip">📱 MDM <b>·</b> EDR</div>
     <div class="chip">⚡ Built for <b>uptime</b></div></div>
