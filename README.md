@@ -4,7 +4,7 @@
 
 An interactive dark portfolio focused on IT infrastructure, network security, MDM, EDR, customer engineering and automation.
 
-**Highlights:** a WebGL 3D particle sculpture (~14k particles) that transforms between a planet, DNA helix, network constellation, server racks, wave field, galaxy and "DN" as you scroll · radar-style security emblem with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
+**Highlights:** graphite, amber and electric-blue theme · an animated 3D data-centre scene (server racks with blinking LEDs, firewall and switch cabinet, workstations, CCTV, Wi-Fi AP and cables carrying data packets) that orbits slowly and follows the mouse · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
 
 ## Live website
 https://darshan-gowda1995.github.io/My-Profile/
