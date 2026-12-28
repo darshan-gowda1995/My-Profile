@@ -4,7 +4,7 @@
 
 An interactive dark portfolio focused on IT infrastructure, network security, MDM, EDR, customer engineering and automation.
 
-**Highlights:** animated 3D data-centre aisle background (server racks with blinking LEDs, overhead cable trays carrying data packets) · radar-style security emblem with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
+**Highlights:** animated server aisle lit from the far end by a warm light that sits behind the hero shield like an eclipse, so the mint, blue and violet foreground stands out · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
 
 ## Live website
 https://darshan-gowda1995.github.io/My-Profile/
