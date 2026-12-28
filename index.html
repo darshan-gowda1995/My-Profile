@@ -546,74 +546,78 @@ const roles=['IT Infrastructure Engineer','Network & Firewall Specialist','MDM +
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 (function type(){const el=document.getElementById('typed');if(reduce){el.textContent=roles[0];return}let r=0,c=0,del=false;(function tick(){const w=roles[r];el.textContent=w.slice(0,c);if(!del&&c===w.length){del=true;return setTimeout(tick,1600)}if(del&&c===0){del=false;r=(r+1)%roles.length}c+=del?-1:1;setTimeout(tick,del?35:70)})()})();
 
-// network fabric background: circuit-style traces, routed packets, ping ripples, cursor flashlight
+// animated background — choose with ?bg=fiber | globe | horizon (default: fiber)
 (function(){
 const cv=document.getElementById('net'),x=cv.getContext('2d');
-const COLORS=['94,242,198','56,189,248','167,139,250'];
-let W,H,DPR,G,nodes,traces,packets,pings,dim,bright,lens,lensX,sprites,mouse={x:-9999,y:-9999},last=0,nextPing=0;
-const rnd=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.random()*a.length|0];
-function off(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
-function sprite(rgb){const s=off(48,48),c=s.getContext('2d'),g=c.createRadialGradient(24,24,0,24,24,24);g.addColorStop(0,`rgba(${rgb},1)`);g.addColorStop(.25,`rgba(${rgb},.55)`);g.addColorStop(1,`rgba(${rgb},0)`);c.fillStyle=g;c.fillRect(0,0,48,48);return s}
-function route(a,b){ // horizontal, 45deg chamfer, vertical
-  const dx=b.x-a.x,dy=b.y-a.y,c=Math.min(Math.abs(dx),Math.abs(dy),G*.5),sx=Math.sign(dx),sy=Math.sign(dy);
-  const pts=[[a.x,a.y]];
-  if(dx&&dy){pts.push([b.x-sx*c,a.y],[b.x,a.y+sy*c])}
-  pts.push([b.x,b.y]);
-  const L=[0];for(let i=1;i<pts.length;i++)L.push(L[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
-  return{a,b,pts,L,len:L[L.length-1]};
-}
-function at(t,s){s=Math.max(0,Math.min(t.len,s));let i=1;while(i<t.L.length-1&&t.L[i]<s)i++;const k=(s-t.L[i-1])/((t.L[i]-t.L[i-1])||1),p=t.pts[i-1],q=t.pts[i];return[p[0]+(q[0]-p[0])*k,p[1]+(q[1]-p[1])*k]}
-function build(){
-  DPR=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;
-  G=W<640?52:64;const cols=Math.ceil(W/G)+1,rows=Math.ceil(H/G)+1;nodes=[];const grid={};
-  for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){if(Math.random()<(W<640?.16:.2)){const r=Math.random(),n={x:i*G+G/2,y:j*G+G/2,i,j,type:r<.12?'core':r<.45?'switch':'end',flash:0,links:[]};
-    if(n.type==='core')n.label=pick(['FW','SW','AP','NVR','EDR','DNS','VPN','MDM'])+' 10.'+(rnd(0,255)|0)+'.'+(rnd(0,255)|0)+'.1';nodes.push(n);grid[i+','+j]=n}}
-  traces=[];const seen=new Set();
-  for(const n of nodes){const want=n.type==='core'?3:n.type==='switch'?2:1;let made=0;
-    for(let tries=0;tries<14&&made<want;tries++){const m=grid[(n.i+(rnd(-4,5)|0))+','+(n.j+(rnd(-3,4)|0))];if(!m||m===n)continue;const key=[nodes.indexOf(n),nodes.indexOf(m)].sort().join('-');if(seen.has(key))continue;seen.add(key);const t=route(n,m);traces.push(t);n.links.push(t);m.links.push(t);made++}}
-  // static layers
-  const paint=(c,a)=>{const g=c.getContext('2d');g.scale(DPR,DPR);
-    g.fillStyle=`rgba(140,180,220,${a*.22})`;for(let i=0;i<cols;i++)for(let j=0;j<rows;j++)g.fillRect(i*G+G/2-.6,j*G+G/2-.6,1.2,1.2);
-    g.lineWidth=1;g.lineJoin='round';g.strokeStyle=`rgba(94,242,198,${a*.5})`;
-    for(const t of traces){g.beginPath();g.moveTo(...t.pts[0]);for(const p of t.pts.slice(1))g.lineTo(...p);g.stroke()}
-    for(const n of nodes){
-      if(n.type==='core'){g.strokeStyle=`rgba(56,189,248,${a})`;g.fillStyle='#070d18';g.lineWidth=1.2;g.beginPath();for(let k=0;k<6;k++){const an=Math.PI/3*k+Math.PI/6;g.lineTo(n.x+9*Math.cos(an),n.y+9*Math.sin(an))}g.closePath();g.fill();g.stroke();
-        g.fillStyle=`rgba(94,242,198,${a})`;g.fillRect(n.x-2,n.y-2,4,4);g.font='9px "JetBrains Mono",monospace';g.fillStyle=`rgba(150,190,220,${a*.75})`;g.fillText(n.label,n.x+13,n.y-9)}
-      else if(n.type==='switch'){g.strokeStyle=`rgba(167,139,250,${a*.9})`;g.fillStyle='#070d18';g.lineWidth=1;g.beginPath();g.roundRect(n.x-5,n.y-3.5,10,7,2);g.fill();g.stroke();g.fillStyle=`rgba(167,139,250,${a})`;for(let k=-2;k<=2;k+=2)g.fillRect(n.x+k-.5,n.y-.5,1,1)}
-      else{g.fillStyle=`rgba(94,242,198,${a*.8})`;g.beginPath();g.arc(n.x,n.y,1.8,0,7);g.fill()}
-    }};
-  dim=off(cv.width,cv.height);paint(dim,.2);bright=off(cv.width,cv.height);paint(bright,1);
-  const R=200;lens=off(R*2*DPR,R*2*DPR);lensX=lens.getContext('2d');
-  sprites=COLORS.map(sprite);
-  packets=[];const N=Math.min(W<640?14:34,traces.length);for(let k=0;k<N;k++)packets.push(spawn());
-  pings=[];
-}
-function spawn(from){let t=from&&from.links.length?pick(from.links):pick(traces);const fwd=from?t.a===from:Math.random()<.5;
-  return{t,fwd,s:from?0:rnd(0,t.len),v:rnd(50,120),c:Math.random()*3|0,trail:rnd(26,60)}}
-function frame(now){
-  const dt=Math.min(.05,(now-last)/1000||0);last=now;
-  x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,cv.width,cv.height);x.drawImage(dim,0,0);
-  // cursor flashlight
-  if(mouse.x>-999){const R=200,sx=(mouse.x-R)*DPR,sy=(mouse.y-R)*DPR,S=R*2*DPR;lensX.globalCompositeOperation='source-over';lensX.clearRect(0,0,S,S);lensX.drawImage(bright,sx,sy,S,S,0,0,S,S);
-    lensX.globalCompositeOperation='destination-in';const g=lensX.createRadialGradient(S/2,S/2,0,S/2,S/2,S/2);g.addColorStop(0,'rgba(0,0,0,.9)');g.addColorStop(.5,'rgba(0,0,0,.35)');g.addColorStop(1,'rgba(0,0,0,0)');lensX.fillStyle=g;lensX.fillRect(0,0,S,S);x.drawImage(lens,sx,sy)}
-  x.setTransform(DPR,0,0,DPR,0,0);x.globalCompositeOperation='lighter';
-  // pings
-  if(now>nextPing&&nodes.length){const cores=nodes.filter(n=>n.type==='core');const n=pick(cores.length?cores:nodes);pings.push({x:n.x,y:n.y,t:0});n.flash=1;nextPing=now+rnd(900,2200)}
-  for(const p of pings){p.t+=dt;const k=p.t/2.2,r=8+k*140;x.strokeStyle=`rgba(56,189,248,${.35*(1-k)})`;x.lineWidth=1.2;x.beginPath();x.arc(p.x,p.y,r,0,7);x.stroke()}
-  pings=pings.filter(p=>p.t<2.2);
-  // packets
-  for(const p of packets){p.s+=p.v*dt;const rgb=COLORS[p.c];
-    for(let k=8;k>=1;k--){const d=p.s-p.trail*k/8,pos=at(p.t,p.fwd?d:p.t.len-d);if(d<0)continue;x.fillStyle=`rgba(${rgb},${.32*(1-k/9)})`;x.fillRect(pos[0]-1,pos[1]-1,2,2)}
-    const pos=at(p.t,p.fwd?p.s:p.t.len-p.s);x.drawImage(sprites[p.c],pos[0]-12,pos[1]-12,24,24);x.fillStyle='#eafff8';x.fillRect(pos[0]-1.1,pos[1]-1.1,2.2,2.2);
-    if(p.s>=p.t.len){const end=p.fwd?p.t.b:p.t.a;end.flash=1;Object.assign(p,spawn(end))}}
-  for(const n of nodes){if(n.flash>0){x.globalAlpha=n.flash;x.drawImage(sprites[n.type==='switch'?2:1],n.x-18,n.y-18,36,36);x.globalAlpha=1;n.flash=Math.max(0,n.flash-dt*1.8)}}
-  x.globalCompositeOperation='source-over';
-  if(!reduce)requestAnimationFrame(frame);
-}
-let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{build();if(reduce)frame(0)},200)});
-addEventListener('mousemove',e=>{mouse.x=e.clientX;mouse.y=e.clientY},{passive:true});
-document.addEventListener('mouseleave',()=>{mouse.x=mouse.y=-9999});
-(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{build();requestAnimationFrame(frame)});
+const BG=(new URLSearchParams(location.search).get('bg')||'fiber').toLowerCase();
+const RGB=['94,242,198','56,189,248','167,139,250'];
+let W,H,DPR,mouse={x:-1,y:-1,tx:-1,ty:-1},t0=performance.now(),S={};
+const rnd=(a,b)=>a+Math.random()*(b-a);
+function glow(rgb,r){const c=document.createElement('canvas');c.width=c.height=r*2;const g=c.getContext('2d'),gr=g.createRadialGradient(r,r,0,r,r,r);gr.addColorStop(0,`rgba(${rgb},1)`);gr.addColorStop(.3,`rgba(${rgb},.45)`);gr.addColorStop(1,`rgba(${rgb},0)`);g.fillStyle=gr;g.fillRect(0,0,r*2,r*2);return c}
+const sprites=RGB.map(c=>glow(c,32));
+
+/* ---------- 1. FIBER OPTICS ---------- */
+const fiber={
+  init(){const n=W<640?18:30;S.strands=Array.from({length:n},(_,i)=>{const k=i/(n-1);return{k,off:(k-.5)*(W<640?90:200),amp:rnd(18,46),f:rnd(.0016,.0032),ph:rnd(0,6.28),sp:rnd(.12,.3),c:i%3,a:rnd(.10,.26),
+    pulses:Array.from({length:Math.random()<.6?1:2},()=>({u:Math.random(),v:rnd(.05,.11)}))}})},
+  y(s,X,t){const u=X/W,base=(W<640?H*(.97-.2*u):H*(.92-.62*u))+Math.sin(u*3.1+t*.15)*H*(W<640?.02:.05);let y=base+s.off*(1-.35*Math.sin(u*3.14))+Math.sin(X*s.f+s.ph+t*s.sp)*s.amp;
+    if(mouse.x>=0){const d=X-mouse.x;y+=(mouse.y-y)*.28*Math.exp(-d*d/(2*170*170))*Math.exp(-Math.abs(mouse.y-y)/260)}return y},
+  draw(t,dt){x.globalCompositeOperation='lighter';x.lineWidth=1.15;
+    for(const s of S.strands){
+      const g=x.createLinearGradient(0,H,W,0);g.addColorStop(0,`rgba(${RGB[s.c]},0)`);g.addColorStop(.18,`rgba(${RGB[s.c]},${s.a})`);g.addColorStop(.55,`rgba(${RGB[(s.c+1)%3]},${s.a})`);g.addColorStop(1,`rgba(${RGB[(s.c+2)%3]},${s.a*.4})`);
+      x.strokeStyle=g;x.beginPath();for(let X=-20;X<=W+20;X+=14){const Y=fiber.y(s,X,t);X<0?x.moveTo(X,Y):x.lineTo(X,Y)}x.stroke();
+      for(const p of s.pulses){p.u+=p.v*dt;if(p.u>1.15)p.u=-.15;const X=p.u*W,Y=fiber.y(s,X,t);
+        x.strokeStyle=`rgba(${RGB[s.c]},.9)`;x.lineWidth=2;x.beginPath();for(let k=0;k<=8;k++){const XX=X-k*9;const YY=fiber.y(s,XX,t);k?x.lineTo(XX,YY):x.moveTo(XX,YY)}x.globalAlpha=.55;x.stroke();x.globalAlpha=1;x.lineWidth=1.15;
+        x.drawImage(sprites[s.c],X-18,Y-18,36,36)}}
+    x.globalCompositeOperation='source-over'}
+};
+
+/* ---------- 2. GLOBAL NETWORK (rotating dotted globe with data arcs) ---------- */
+const globe={
+  init(){const n=W<640?1400:2800;S.pts=[];const ga=Math.PI*(3-Math.sqrt(5));for(let i=0;i<n;i++){const y=1-2*(i+.5)/n,r=Math.sqrt(1-y*y),th=ga*i;S.pts.push([Math.cos(th)*r,y,Math.sin(th)*r])}
+    S.R=W<640?W*.95:Math.max(W*.42,480);S.cx=W*.5;S.cy=H+S.R*(W<640?.5:.42);S.arcs=[];for(let i=0;i<(W<640?5:9);i++)S.arcs.push(globe.arc(Math.random()))},
+  arc(p0){const up=S.pts.filter(p=>p[1]>.2),a=up[Math.random()*up.length|0],b=up[Math.random()*up.length|0];return{a,b,p:p0||0,v:rnd(.18,.35),c:Math.random()*3|0}},
+  rot(p,ry,rx){let[X,Y,Z]=p;const c=Math.cos(ry),s=Math.sin(ry);[X,Z]=[X*c+Z*s,-X*s+Z*c];const c2=Math.cos(rx),s2=Math.sin(rx);[Y,Z]=[Y*c2-Z*s2,Y*s2+Z*c2];return[X,Y,Z]},
+  slerp(a,b,u,lift){const d=Math.acos(Math.max(-1,Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])))||1e-6,s=Math.sin(d),k1=Math.sin((1-u)*d)/s,k2=Math.sin(u*d)/s,h=1+lift*Math.sin(Math.PI*u)*d*.07;return[(a[0]*k1+b[0]*k2)*h,(a[1]*k1+b[1]*k2)*h,(a[2]*k1+b[2]*k2)*h]},
+  draw(t,dt){const ry=t*.05+(mouse.x>=0?(mouse.x/W-.5)*.6:0),rx=.42+(mouse.y>=0?(mouse.y/H-.5)*.1:0),{R,cx,cy}=S;
+    const halo=x.createRadialGradient(cx,cy,R*.9,cx,cy,R*1.25);halo.addColorStop(0,'rgba(56,189,248,.10)');halo.addColorStop(1,'rgba(56,189,248,0)');x.fillStyle=halo;x.beginPath();x.arc(cx,cy,R*1.25,0,7);x.fill();
+    const body=x.createRadialGradient(cx-R*.3,cy-R*.4,R*.1,cx,cy,R);body.addColorStop(0,'rgba(20,40,64,.55)');body.addColorStop(1,'rgba(5,8,15,.2)');x.fillStyle=body;x.beginPath();x.arc(cx,cy,R,0,7);x.fill();
+    x.strokeStyle='rgba(94,242,198,.18)';x.lineWidth=1;x.beginPath();x.arc(cx,cy,R,0,7);x.stroke();
+    for(const p of S.pts){const[X,Y,Z]=globe.rot(p,ry,rx);if(Z<-.15)continue;const a=Z>0?.16+.6*Z:.04;x.fillStyle=`rgba(${Z>0?'140,220,255':'94,242,198'},${a})`;const s=Z>0?1+Z*.8:.7;x.fillRect(cx+X*R-s/2,cy-Y*R-s/2,s,s)}
+    x.save();x.beginPath();x.arc(cx,cy,R*1.06,0,7);x.clip();x.globalCompositeOperation='lighter';
+    for(const A of S.arcs){A.p+=A.v*dt;const head=Math.min(1,A.p),tail=Math.max(0,A.p-.45);if(tail>=1){Object.assign(A,globe.arc());continue}
+      x.beginPath();let vis=false;for(let u=tail;u<=head+1e-6;u+=.02){const q=globe.rot(globe.slerp(A.a,A.b,u,1),ry,rx);const X=cx+q[0]*R,Y=cy-q[1]*R;if(q[2]<-.05){vis=false;continue}vis?x.lineTo(X,Y):x.moveTo(X,Y);vis=true}
+      x.strokeStyle=`rgba(${RGB[A.c]},.75)`;x.lineWidth=1.6;x.stroke();
+      if(A.p<1){const q=globe.rot(globe.slerp(A.a,A.b,head,1),ry,rx);if(q[2]>-.05)x.drawImage(sprites[A.c],cx+q[0]*R-16,cy-q[1]*R-16,32,32)}
+      for(const e of [A.a,A.b]){const q=globe.rot(e,ry,rx);if(q[2]>0){x.fillStyle=`rgba(${RGB[A.c]},.9)`;x.beginPath();x.arc(cx+q[0]*R,cy-q[1]*R,2.2,0,7);x.fill()}}}
+    x.restore();x.globalCompositeOperation='source-over'}
+};
+
+/* ---------- 3. DATA HORIZON (perspective grid + aurora) ---------- */
+const horizon={
+  init(){S.hz=H*(W<640?.8:.76);S.beams=Array.from({length:W<640?5:9},()=>({x:rnd(.05,.95),p:Math.random(),v:rnd(.08,.18),c:Math.random()*3|0}))},
+  draw(t,dt){const hz=S.hz,vx=W/2+(mouse.x>=0?(mouse.x-W/2)*.08:0);
+    const au=x.createRadialGradient(vx,hz,0,vx,hz,W*.6);au.addColorStop(0,'rgba(94,242,198,.20)');au.addColorStop(.35,'rgba(56,189,248,.10)');au.addColorStop(.7,'rgba(167,139,250,.05)');au.addColorStop(1,'rgba(0,0,0,0)');
+    x.fillStyle=au;x.fillRect(0,0,W,H);
+    x.fillStyle='rgba(94,242,198,.35)';x.fillRect(0,hz-.5,W,1);
+    const floor=H-hz;x.lineWidth=1;
+    for(let i=-24;i<=24;i++){const bx=vx+i*(W/12);x.strokeStyle=`rgba(56,189,248,${.16-Math.abs(i)*.004})`;x.beginPath();x.moveTo(vx+(bx-vx)*.02,hz);x.lineTo(bx,H);x.stroke()}
+    const sp=(t*.18)%1;for(let k=0;k<18;k++){const z=(k+1-sp)/18,y=hz+floor*Math.pow(1-z,2.2);if(y<=hz+1)continue;x.strokeStyle=`rgba(94,242,198,${.04+.22*(1-z)})`;x.beginPath();x.moveTo(0,y);x.lineTo(W,y);x.stroke()}
+    x.globalCompositeOperation='lighter';
+    for(const b of S.beams){b.p+=b.v*dt;if(b.p>1){b.p=0;b.x=rnd(.05,.95);b.c=Math.random()*3|0}const z=1-b.p,lx=b.x*W,X=vx+(lx-vx)*(1-Math.pow(z,2.2)*.98),Y=hz+floor*(1-Math.pow(z,2.2));
+      const len=40+120*b.p;const g=x.createLinearGradient(X,Y,X,Y-len);g.addColorStop(0,`rgba(${RGB[b.c]},.7)`);g.addColorStop(1,`rgba(${RGB[b.c]},0)`);x.strokeStyle=g;x.lineWidth=1.5+b.p*1.5;x.beginPath();x.moveTo(X,Y);x.lineTo(X,Y-len);x.stroke();x.drawImage(sprites[b.c],X-14,Y-14,28,28)}
+    x.globalCompositeOperation='source-over';}
+};
+
+const MODES={fiber,globe,horizon},M=MODES[BG]||fiber;
+function size(){DPR=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;M.init()}
+let last=performance.now();
+function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;const t=(now-t0)/1000;
+  if(mouse.tx>=0){mouse.x=mouse.x<0?mouse.tx:mouse.x+(mouse.tx-mouse.x)*.08;mouse.y=mouse.y<0?mouse.ty:mouse.y+(mouse.ty-mouse.y)*.08}
+  x.setTransform(DPR,0,0,DPR,0,0);x.clearRect(0,0,W,H);M.draw(t,reduce?0:dt);if(!reduce)requestAnimationFrame(frame)}
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{size();if(reduce)frame(performance.now())},150)});
+addEventListener('mousemove',e=>{mouse.tx=e.clientX;mouse.ty=e.clientY},{passive:true});
+size();requestAnimationFrame(frame);
 })();
 
 // cursor glow + scroll progress + nav active + timeline bar
