@@ -4,7 +4,7 @@
 
 An interactive dark portfolio focused on IT infrastructure, network security, MDM, EDR, customer engineering and automation.
 
-**Highlights:** animated network-particle background · radar-style security emblem with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
+**Highlights:** animated circuit-style network fabric background (routed data packets, ping ripples, cursor flashlight) · radar-style security emblem with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
 
 ## Live website
 https://darshan-gowda1995.github.io/My-Profile/
@@ -29,6 +29,7 @@ https://darshan-gowda1995.github.io/My-Profile/
 - `index.html` — the whole site in one file (styles, scripts and brand icons inlined; no build step)
 - `assets/darshan-headshot.webp` — square headshot used in the About card
 - `assets/darshan-avatar.jpg` — square avatar (link previews, GitHub profile)
+- `backup/space-theme.html` — backup of the previous version with the space/particle background ([live preview](https://darshan-gowda1995.github.io/My-Profile/backup/space-theme.html)). To restore it, copy it over `index.html` and change `../assets/` back to `assets/`.
 - `github-profile/README.md` — animated GitHub profile README (copy into a repo named `darshan-gowda1995`)
 
 Brand icons come from [Simple Icons](https://simpleicons.org) (CC0). Brands not in that set (Sophos, CrowdStrike, SentinelOne) use simple monogram badges.
