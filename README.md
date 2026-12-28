@@ -4,7 +4,7 @@
 
 An interactive dark portfolio focused on IT infrastructure, network security, MDM, EDR, customer engineering and automation.
 
-**Highlights:** animated circuit-style network fabric background (routed data packets, ping ripples, cursor flashlight) · radar-style security emblem with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
+**Highlights:** animated background with three styles — fiber optics (default), `?bg=globe` (rotating global network) and `?bg=horizon` (data-horizon grid) · radar-style security emblem with orbiting brand logos · typing role rotator · scrolling logo marquee · animated counters · live, clickable office network topology with moving packets · grouped tech-stack logo grid · animated career timeline · filterable projects · an interactive terminal (`help`, `whoami`, `skills`, `ping`…).
 
 ## Live website
 https://darshan-gowda1995.github.io/My-Profile/
